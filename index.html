@@ -7,21 +7,26 @@
 <meta property="og:title" content="ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك">
 <meta property="og:description" content="اعرف فرق الأسمنت والجاز في نفس اليوم. رقابة البونات والخامات والوقود والتقارير لمحطات الخرسانة الجاهزة.">
 <meta property="og:image" content="https://ahmedy1902.github.io/Con-Track/assets/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك"><meta property="og:locale" content="ar_EG">
 <meta property="og:url" content="https://ahmedy1902.github.io/Con-Track/">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/logo.webp">
+<link rel="canonical" href="https://ahmedy1902.github.io/Con-Track/">
+<meta name="theme-color" content="#0a2a4a">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ahmedy1902.github.io/Con-Track/assets/og-image.jpg">
 <!-- ANALYTICS: Ahmed — put your GA4 Measurement ID or Plausible domain here to enable. No ID = no tracking, no cookies.
      window.CONTRACK_GA_ID = 'G-XXXXXXXXXX'; -->
 <script>window.CONTRACK_GA_ID='';window.CONTRACK_PLAUSIBLE_DOMAIN='';</script>
 <style>
-:root{--bg:#07182b;--surface:#0d2742;--card:#102f4d;--text:#f4f7fb;--muted:#c3d2e2;--accent:#f59e0b;--accent-text:#1a1200;--border:#24507c}
+:root{--bg:#04101f;--surface:#0a2a4a;--card:#0d2f52;--text:#f4f7fb;--muted:#c9d8e8;--accent:#f59e0b;--accent-text:#1a1200;--border:#24507c;--teal:#2dd4bf}
 html[data-theme=light]{--bg:#f4f7fb;--surface:#fff;--card:#fff;--text:#10233a;--muted:#43566b;--accent:#b45309;--accent-text:#fff;--border:#cfdce9}
-*{box-sizing:border-box}html,body{overflow-x:hidden}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+*{box-sizing:border-box}html,body{overflow-x:clip}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -100px,rgba(245,158,11,.18),transparent 60%),radial-gradient(800px 500px at 0 300px,rgba(45,212,191,.10),transparent 60%),var(--bg);color:var(--text);line-height:1.75}html[data-theme=light] body{background:var(--bg)}
 a{color:var(--accent)}img{max-width:100%;height:auto;display:block}
-header{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:2px solid var(--accent);display:flex;align-items:center;gap:10px;padding:8px 16px;flex-wrap:wrap}.tabs{order:3;flex-basis:100%;display:flex;gap:8px;flex-wrap:wrap;padding:6px 2px 2px}.tabs a{flex:0 0 auto;color:var(--text);text-decoration:none;font-weight:700;padding:7px 16px;border:1px solid var(--border);border-radius:999px;background:rgba(255,255,255,.04)}.tabs a:hover,.tabs a:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}.tabs a.active{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}section{scroll-margin-top:132px}
 header img{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#fff}
 .brand{font-weight:800;font-size:20px;margin-inline-end:auto}
-button,.btn{background:var(--accent);color:var(--accent-text);border:0;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}button,.btn{background:var(--accent);color:var(--accent-text);border:0;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
 .ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
 main{max-width:1180px;margin:auto;padding:0 18px 90px}
 section{padding:56px 0 8px}h1{font-size:clamp(30px,5.2vw,56px);line-height:1.35;margin:10px 0;overflow-wrap:break-word}
@@ -32,18 +37,25 @@ h2{font-size:clamp(25px,3.6vw,38px);margin:0 0 14px}h3{margin:8px 0}.lead{font-s
 .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
 .shot{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden}
 .shot div{padding:14px 16px}.shot img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
-.shot.tall img{aspect-ratio:16/9;object-fit:contain;background:#0a2a4a}
+.shot.tall img{aspect-ratio:3/4;object-fit:contain;background:var(--surface)}
 details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin:10px 0}
 summary{font-weight:800;cursor:pointer}
 .wa-float{position:fixed;bottom:16px;inset-inline-end:16px;z-index:30;background:#25d366;color:#062b16;border-radius:999px;padding:12px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 footer{border-top:1px solid var(--border);padding:28px 18px 100px;text-align:center;color:var(--muted)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}section{padding-top:40px}.wa-float{bottom:12px;padding:10px 14px}main{padding-bottom:110px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}section{padding-top:40px;scroll-margin-top:176px}.wa-float{bottom:12px;padding:10px 14px}main{padding-bottom:110px}header{gap:6px;padding:6px 10px}header img{width:34px;height:34px}header .btn,header button{padding:7px 10px;font-size:14px}.brand{font-size:17px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.tabs a{text-align:center;padding:6px 4px;font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body>
 <header><img src="assets/logo.webp" alt="ConTrack"><span class="brand">ConTrack</span>
 <button class="ghost" id="langBtn" type="button">English</button>
 <button class="ghost" id="themeBtn" type="button" aria-label="Theme">☀️ فاتح</button>
-<a class="btn" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي" data-en="Book a demo">احجز عرض تجريبي</a></header>
+<a class="btn" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي" data-en="Book a demo">احجز عرض تجريبي</a><nav class="tabs" aria-label="أقسام الصفحة">
+<a href="#problem" data-ar="المشكلة" data-en="Problem">المشكلة</a>
+<a href="#solution" data-ar="الحل" data-en="Solution">الحل</a>
+<a href="#screens" data-ar="الشاشات" data-en="Screens">الشاشات</a>
+<a href="#trust" data-ar="الثقة" data-en="Trust">الثقة</a>
+<a href="#faq" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a>
+<a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+</nav></header>
 <main>
 <!-- HERO / المشكلة -->
 <section class="hero">
@@ -51,11 +63,11 @@ footer{border-top:1px solid var(--border);padding:28px 18px 100px;text-align:cen
 <p class="muted" data-ar="نظام رقابة محطات الخرسانة الجاهزة" data-en="Ready-mix concrete plant control system">نظام رقابة محطات الخرسانة الجاهزة</p>
 <h1 data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</h1>
 <p class="lead" data-ar="اعرف فرق الأسمنت والجاز في نفس اليوم" data-en="Know your cement and diesel variance the same day">اعرف فرق الأسمنت والجاز في نفس اليوم</p>
-<p class="muted" data-ar="بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي كل بون وكل طن وكل لتر سولار متسجّل ومتشاف لحظة بلحظة." data-en="A missing ticket, a changed weight, short diesel — and you are the last to know. ConTrack records every ticket, ton and litre in real time.">بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي كل بون وكل طن وكل لتر سولار متسجّل ومتشاف لحظة بلحظة.</p>
+<p class="muted" data-ar="بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول." data-en="A missing ticket, a changed weight, short diesel — and you are the last to know. ConTrack keeps tickets, materials and diesel recorded and visible as work is entered.">بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول.</p>
 <p><a class="btn" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي على واتساب" data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</a>
 <a class="btn ghost" href="#screens" data-ar="شوف الشاشات" data-en="See the screens">شوف الشاشات</a></p>
 </div>
-<figure class="frame" style="margin:0"><img src="assets/hero-dashboard.webp" alt="لوحة مالك الشركة متعددة المحطات في ConTrack" fetchpriority="high"></figure>
+<figure style="margin:0"><div class="frame"><img width="1440" height="810" src="assets/hero-dashboard.webp" alt="لوحة مالك الشركة متعددة المحطات في ConTrack" fetchpriority="high"></div><figcaption class="muted" style="font-size:14px;margin-top:8px" data-ar="لقطة من نسخة تجريبية ببيانات للعرض فقط." data-en="Screenshot from a demo with sample data only.">لقطة من نسخة تجريبية ببيانات للعرض فقط.</figcaption></figure>
 </section>
 
 <section id="problem"><h2 data-ar="المشكلة" data-en="The problem">المشكلة</h2>
@@ -67,9 +79,9 @@ footer{border-top:1px solid var(--border);padding:28px 18px 100px;text-align:cen
 
 <section id="solution"><h2 data-ar="الحل" data-en="The solution">الحل</h2>
 <div class="grid">
-<div class="card"><h3 data-ar="تحقق ثنائي" data-en="Dual verification">تحقق ثنائي</h3><p class="muted" data-ar="كل كمية بتتدخل من شخصين مستقلين، وأي اختلاف بيوقف البون وبيبان للمدير والمالك." data-en="Every quantity entered independently by two people; mismatches stop the ticket and alert manager and owner.">كل كمية بتتدخل من شخصين مستقلين، وأي اختلاف بيوقف البون وبيبان للمدير والمالك.</p></div>
+<div class="card"><h3 data-ar="تحقق ثنائي" data-en="Dual verification">تحقق ثنائي</h3><p class="muted" data-ar="الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد." data-en="Key quantities are entered independently by two people; mismatches surface to management before approval.">الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد.</p></div>
 <div class="card"><h3 data-ar="أرصدة محسوبة" data-en="Calculated balances">أرصدة محسوبة</h3><p class="muted" data-ar="رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت." data-en="Each material balance calculated from supply and consumption, with variance vs last count on the card.">رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت.</p></div>
-<div class="card"><h3 data-ar="رقابة وقود وأسطول" data-en="Fuel and fleet control">رقابة وقود وأسطول</h3><p class="muted" data-ar="استلام وصرف السولار بمطابقة وزن وكثافة، وحالة كل خلاطة ومعدة وحضور الطاقم." data-en="Diesel receipt and issue matched by weight and density, fleet and attendance status.">استلام وصرف السولار بمطابقة وزن وكثافة، وحالة كل خلاطة ومعدة وحضور الطاقم.</p></div>
+<div class="card"><h3 data-ar="رقابة وقود وأسطول" data-en="Fuel and fleet control">رقابة وقود وأسطول</h3><p class="muted" data-ar="رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم." data-en="Diesel receipt control by weight and density, plus fleet and attendance tracking.">رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم.</p></div>
 </div></section>
 
 <section id="screens"><h2 data-ar="الشاشات" data-en="Screens">الشاشات</h2>
@@ -105,28 +117,32 @@ footer{border-top:1px solid var(--border);padding:28px 18px 100px;text-align:cen
 <a class="wa-float" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
 <script>
 const shots=[
-['hero-dashboard.webp','كل محطاتك في شاشة واحدة','All your plants on one screen','لوحة مالك الشركة'],
-['trips.webp','كل بون ماشي قدام عينك','Every ticket moving in front of you','لوحة النقلات الحية'],
-['verification.webp','الاختلاف بيقف قبل ما يعدي','Mismatches stop before they pass','مركز التحقق الثنائي'],
-['supply.webp','الصومعة بتتكلم قبل ما تفضى','The silo speaks before it empties','توريد الخامات وأرصدة الصوامع'],
-['fuel.webp','الجاز بمطابقة وزن وكثافة','Diesel matched by weight and density','رقابة الوقود'],
-['reports.webp','فرق اليوم في نفس اليوم','Today\u2019s variance, today','تقارير الإنتاج اليومية'],
-['staff.webp','مين حضر ومين اشتغل','Who attended, who worked','الحضور والطاقم'],
-['driver.webp','السائق شايف بونه بس','The driver sees only his ticket','مقصورة السائق على الموبايل']];
+['hero-dashboard.webp','كل محطاتك في شاشة واحدة','All your plants on one screen','لوحة مالك الشركة','Owner dashboard'],
+['trips.webp','كل بون ماشي قدام عينك','Every ticket moving in front of you','لوحة النقلات الحية','Live trips board'],
+['verification.webp','الاختلاف بيقف قبل ما يعدي','Mismatches stop before they pass','مركز التحقق الثنائي','Dual verification center'],
+['supply.webp','الصومعة بتتكلم قبل ما تفضى','The silo speaks before it empties','توريد الخامات وأرصدة الصوامع','Supply and silo balances'],
+['fuel.webp','الجاز بمطابقة وزن وكثافة','Diesel matched by weight and density','رقابة الوقود','Fuel control'],
+['reports.webp','فرق اليوم في نفس اليوم','Today\u2019s variance, today','تقارير الإنتاج اليومية','Daily production reports'],
+['staff.webp','مين حضر ومين اشتغل','Who attended, who worked','الحضور والطاقم','Attendance and staff'],
+['driver.webp','السائق شايف بونه بس','The driver sees only his ticket','مقصورة السائق على الموبايل','Driver mobile cockpit']];
 let lang='ar';
-function renderShots(){document.getElementById('shots').innerHTML=shots.map(s=>`<article class="shot${s[0]=='driver.webp'?' tall':''}"><img src="assets/${s[0]}" alt="${lang=='ar'?s[3]:s[2]}" loading="lazy"><div><h3>${lang=='ar'?s[1]:s[2]}</h3><p class="muted">${lang=='ar'?s[3]:s[1]}</p></div></article>`).join('')}
+function renderShots(){document.getElementById('shots').innerHTML=shots.map(s=>`<article class="shot${(s[0]=='driver.webp'||s[0]=='staff.webp')?' tall':''}"><img width="1440" height="810" src="assets/${s[0]}" alt="${lang=='ar'?s[3]:s[4]}" loading="lazy"><div><h3>${lang=='ar'?s[1]:s[2]}</h3><p class="muted">${lang=='ar'?s[3]:s[4]}</p></div></article>`).join('')}
 renderShots();
 const root=document.documentElement;
-if(localStorage.contrackTheme)root.dataset.theme=localStorage.contrackTheme;
-else if(matchMedia('(prefers-color-scheme: light)').matches)root.dataset.theme='light';
+try{if(localStorage.contrackTheme)root.dataset.theme=localStorage.contrackTheme}catch(e){}
 const themeBtn=document.getElementById('themeBtn');
 function paintTheme(){themeBtn.textContent=root.dataset.theme=='dark'?'☀️ فاتح':'🌙 غامق'}
 paintTheme();
-themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme=='dark'?'light':'dark';localStorage.contrackTheme=root.dataset.theme;paintTheme()};
+themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme=='dark'?'light':'dark';try{localStorage.contrackTheme=root.dataset.theme}catch(e){}paintTheme()};
 document.getElementById('langBtn').onclick=e=>{lang=lang=='ar'?'en':'ar';root.lang=lang;root.dir=lang=='ar'?'rtl':'ltr';e.target.textContent=lang=='ar'?'English':'عربي';document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);renderShots();paintTheme()};
+// Sticky anchor tabs: highlight section in view (same page, no tab panels).
+const tabLinks=[...document.querySelectorAll('.tabs a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabLinks.forEach(a=>{const on=a.hash=='#'+e.target.id;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','location');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')})}})},{rootMargin:'-35% 0px -55% 0px'});
+['problem','solution','screens','trust','faq','contact'].forEach(id=>io.observe(document.getElementById(id)));
+addEventListener('scroll',()=>{if(scrollY<300)tabLinks.forEach(a=>a.classList.remove('active'));if(innerHeight+scrollY>=document.body.scrollHeight-4){tabLinks.forEach(a=>a.classList.toggle('active',a.hash=='#contact'))}},{passive:true});
 // WhatsApp click counting: local counter + analytics event if Ahmed enables GA/Plausible above.
 document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',()=>{
- const n=+(localStorage.contrackWaClicks||0)+1;localStorage.contrackWaClicks=n;
+ let n=1;try{n=+(localStorage.contrackWaClicks||0)+1;localStorage.contrackWaClicks=n}catch(e){}
  if(window.gtag)gtag('event','whatsapp_click',{count:n});
  if(window.plausible)plausible('WhatsApp Click');
 }));
