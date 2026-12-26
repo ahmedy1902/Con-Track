@@ -12,109 +12,304 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/logo.webp">
 <link rel="canonical" href="https://ahmedy1902.github.io/Con-Track/">
-<meta name="theme-color" content="#0a2a4a">
+<meta name="theme-color" content="#141a21">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ahmedy1902.github.io/Con-Track/assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Changa:wght@500;600;700;800&display=swap" rel="stylesheet">
 <!-- ANALYTICS: Ahmed — put your GA4 Measurement ID or Plausible domain here to enable. No ID = no tracking, no cookies.
      window.CONTRACK_GA_ID = 'G-XXXXXXXXXX'; -->
-<script>window.CONTRACK_GA_ID='';window.CONTRACK_PLAUSIBLE_DOMAIN='';</script>
+<script>window.CONTRACK_GA_ID='';window.CONTRACK_PLAUSIBLE_DOMAIN='';try{if(localStorage.contrackTheme)document.documentElement.dataset.theme=localStorage.contrackTheme}catch(e){}</script>
 <style>
-:root{--bg:#04101f;--surface:#0a2a4a;--card:#0d2f52;--text:#f4f7fb;--muted:#c9d8e8;--accent:#f59e0b;--accent-text:#1a1200;--border:#24507c;--teal:#2dd4bf}
-html[data-theme=light]{--bg:#f4f7fb;--surface:#fff;--card:#fff;--text:#10233a;--muted:#43566b;--accent:#b45309;--accent-text:#fff;--border:#cfdce9}
-*{box-sizing:border-box}html,body{overflow-x:clip}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -100px,rgba(245,158,11,.18),transparent 60%),radial-gradient(800px 500px at 0 300px,rgba(45,212,191,.10),transparent 60%),var(--bg);color:var(--text);line-height:1.75}html[data-theme=light] body{background:var(--bg)}
-a{color:var(--accent)}img{max-width:100%;height:auto;display:block}
-header{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:2px solid var(--accent);display:flex;align-items:center;gap:10px;padding:8px 16px;flex-wrap:wrap}.tabs{order:3;flex-basis:100%;display:flex;gap:8px;flex-wrap:wrap;padding:6px 2px 2px}.tabs a{flex:0 0 auto;color:var(--text);text-decoration:none;font-weight:700;padding:7px 16px;border:1px solid var(--border);border-radius:999px;background:rgba(255,255,255,.04)}.tabs a:hover,.tabs a:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}.tabs a.active{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}section{scroll-margin-top:132px}
-header img{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#fff}
-.brand{font-weight:800;font-size:20px;margin-inline-end:auto}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}button,.btn{background:var(--accent);color:var(--accent-text);border:0;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
-.ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
-main{max-width:1180px;margin:auto;padding:0 18px 90px}
-section{padding:56px 0 8px}h1{font-size:clamp(30px,5.2vw,56px);line-height:1.35;margin:10px 0;overflow-wrap:break-word}
-h2{font-size:clamp(25px,3.6vw,38px);margin:0 0 14px}h3{margin:8px 0}.lead{font-size:clamp(18px,2.4vw,24px);color:var(--accent);font-weight:800}
-.muted{color:var(--muted)}.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center;padding-top:36px}
-.frame{border:2px solid var(--accent);border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
-.shot{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden}
-.shot div{padding:14px 16px}.shot img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
-.shot.tall img{aspect-ratio:3/4;object-fit:contain;background:var(--surface)}
-details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin:10px 0}
-summary{font-weight:800;cursor:pointer}
-.wa-float{position:fixed;bottom:16px;inset-inline-end:16px;z-index:30;background:#25d366;color:#062b16;border-radius:999px;padding:12px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-footer{border-top:1px solid var(--border);padding:28px 18px 100px;text-align:center;color:var(--muted)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}section{padding-top:40px;scroll-margin-top:176px}.wa-float{bottom:12px;padding:10px 14px}main{padding-bottom:110px}header{gap:6px;padding:6px 10px}header img{width:34px;height:34px}header .btn,header button{padding:7px 10px;font-size:14px}.brand{font-size:17px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.tabs a{text-align:center;padding:6px 4px;font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Visual system restored from the pre-scroll tabbed version (site-tabs-20261226):
+   charcoal + amber, Cairo/Changa, hazard stripe, rich cards — sales content unchanged. */
+:root{color-scheme:dark;
+  --bg:#10151b;--bg2:#151c24;--card:#1a222c;--ink:#eef2f5;--muted:#a7b3bf;
+  --line:#2c3742;--amber:#D97706;--amber-ink:#231600;--amber-bright:#F59E0B;
+  --green:#57ab5a;--dark:#0b0f14;--dark2:#121922;--dark-ink:#f2f4f6;--dark-muted:#aeb9c4;
+  --chip:#232e39;--shadow:0 18px 44px rgba(0,0,0,.45)}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#f4f6f8;--bg2:#e9edf1;--card:#ffffff;--ink:#17202a;--muted:#45525f;
+  --line:#d7dde3;--amber:#D97706;--green:#146C2E;--dark:#141a21;--dark2:#1c242e;
+  --chip:#eef1f4;--shadow:0 18px 44px rgba(20,26,33,.16)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,sans-serif;line-height:1.75}
+h1,h2,h3{font-family:"Changa","Cairo",sans-serif;line-height:1.35;margin:0}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:3px solid #FBBF24;outline-offset:2px}
+:root[data-theme="light"] :focus-visible{outline-color:#B45309}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;scroll-margin-top:128px}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(28px,4.4vw,42px);font-weight:700}
+.sec-head h2::after{content:"";display:block;width:72px;height:5px;border-radius:3px;background:var(--amber);margin-top:12px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:17px}
+.hazard{height:8px;background:repeating-linear-gradient(45deg,#D97706 0 16px,#141a21 16px 32px)}
+:root[data-theme="light"] .hazard{background:repeating-linear-gradient(45deg,#D97706 0 16px,#f3d9ae 16px 32px)}
+
+/* nav + anchor tabs (old tabbar look, same-page anchors) */
+nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--dark) 92%,transparent);backdrop-filter:blur(8px);color:var(--dark-ink)}
+.nav-in{display:flex;align-items:center;gap:14px;min-height:60px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:"Changa",sans-serif;font-weight:800;font-size:24px;letter-spacing:.4px;text-decoration:none;white-space:nowrap;margin-inline-end:auto}
+.brand b{color:#F59E0B}
+.brand-logo{width:42px;height:42px;object-fit:contain;flex:none;border-radius:10px}
+.lang-btn{background:transparent;border:1.5px solid #46525f;color:var(--dark-ink);border-radius:999px;font-family:inherit;font-weight:800;font-size:14px;padding:6px 16px;min-height:40px;cursor:pointer;white-space:nowrap}
+.lang-btn:hover{border-color:#fff;color:#fff}
+.nav-cta{background:var(--amber);color:var(--amber-ink);text-decoration:none;font-weight:900;border-radius:999px;padding:8px 20px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap}
+.nav-cta:hover{filter:brightness(1.08)}
+.tabbar{position:sticky;top:60px;z-index:39;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #262f3a}
+.tabbar-in{display:flex;gap:6px;padding:8px 20px;max-width:1180px;margin:0 auto}
+.tabbar a{flex:1;text-align:center;background:transparent;border:1.5px solid transparent;color:var(--dark-muted);font-weight:800;font-size:15.5px;padding:8px 10px;min-height:44px;border-radius:999px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}
+.tabbar a:hover{color:#fff}
+.tabbar a.active{background:#D97706;color:#231600}
+:root[data-theme="light"] nav{background:rgba(255,255,255,.94);color:#17202a;border-bottom:1px solid #d7dde3;box-shadow:0 2px 14px rgba(20,26,33,.07)}
+:root[data-theme="light"] .brand{color:#17202a}
+:root[data-theme="light"] .brand b{color:#B45309}
+:root[data-theme="light"] .lang-btn{border-color:#b9c4cf;color:#17202a;background:#fff}
+:root[data-theme="light"] .lang-btn:hover{border-color:#B45309;color:#92400E}
+:root[data-theme="light"] .tabbar{background:rgba(255,255,255,.96);border-top:none;border-bottom:1px solid #d7dde3;box-shadow:0 4px 16px rgba(20,26,33,.06)}
+:root[data-theme="light"] .tabbar a{color:#45525f}
+:root[data-theme="light"] .tabbar a:hover{color:#92400E;background:#fdf3e3}
+:root[data-theme="light"] .tabbar a.active{background:#D97706;color:#231600}
+
+/* hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,#2a3542 0,var(--dark) 55%);color:var(--dark-ink);padding:64px 0 76px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #46525f;color:var(--dark-muted);border-radius:999px;padding:4px 16px;font-weight:800;font-size:14.5px;margin-bottom:20px}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--amber-bright);flex:none}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;overflow-wrap:break-word}
+.hero h1 .hl{color:var(--amber-bright)}
+.hero .lead{color:var(--amber-bright);font-family:"Changa","Cairo",sans-serif;font-weight:700;font-size:clamp(20px,3vw,27px);margin-top:16px}
+.hero .sub{color:var(--dark-muted);font-size:18.5px;margin-top:14px;max-width:560px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:17px;border-radius:14px;padding:13px 26px;min-height:54px;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn-wa{background:var(--amber);color:var(--amber-ink)}
+.btn-wa:hover{filter:brightness(1.08)}
+.btn-ghost{border-color:#46525f;color:var(--dark-ink);background:transparent}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+.shot-frame{background:var(--dark2);border:1px solid #333f4c;border-radius:16px;padding:10px;box-shadow:var(--shadow)}
+.shot-frame img{border-radius:9px;width:100%}
+.shot-cap{color:var(--dark-muted);font-size:13.5px;margin-top:12px;text-align:center}
+:root[data-theme="light"] .hero{background:radial-gradient(900px 480px at 85% -10%,#fdeeda 0,#f7f9fb 58%);color:#17202a}
+:root[data-theme="light"] .hero-badge{border-color:#e3c491;color:#92400E;background:#fff8ec}
+:root[data-theme="light"] .hero h1 .hl,:root[data-theme="light"] .hero .lead{color:#B45309}
+:root[data-theme="light"] .hero .sub{color:#45525f}
+:root[data-theme="light"] .btn-ghost{border-color:#b9c4cf;color:#17202a;background:#fff}
+:root[data-theme="light"] .btn-ghost:hover{border-color:#B45309;color:#92400E}
+:root[data-theme="light"] .shot-frame{background:#fff;border-color:#d7dde3}
+:root[data-theme="light"] .shot-cap{color:#55606c}
+
+/* pain + solution cards */
+.pain-grid,.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pain,.feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.pain .ic,.feat .ic{width:54px;height:54px;border-radius:14px;background:var(--chip);display:grid;place-items:center;color:var(--amber-bright);margin-bottom:16px}
+:root[data-theme="light"] .pain .ic,:root[data-theme="light"] .feat .ic{color:#B45309}
+.pain h3,.feat h3{font-size:21px;margin-bottom:8px}
+.pain p,.feat p{color:var(--muted);font-size:15.5px}
+.solution-sec{background:var(--dark);color:var(--dark-ink);border-block:1px solid #262f3a}
+.solution-sec .sec-head p{color:var(--dark-muted)}
+.solution-sec .feat{background:var(--dark2);border-color:#333f4c}
+.solution-sec .feat p{color:var(--dark-muted)}
+.solution-sec .feat .ic{background:#232e39}
+:root[data-theme="light"] .solution-sec{background:#eef2f5;color:#17202a}
+:root[data-theme="light"] .solution-sec .sec-head p{color:#45525f}
+:root[data-theme="light"] .solution-sec .feat{background:#fff;border-color:#d7dde3}
+:root[data-theme="light"] .solution-sec .feat p{color:#45525f}
+:root[data-theme="light"] .solution-sec .feat .ic{background:#eef1f4}
+:root[data-theme="light"] .pain,:root[data-theme="light"] .feat,:root[data-theme="light"] details,:root[data-theme="light"] .gal-item{box-shadow:0 4px 18px rgba(20,26,33,.05)}
+
+/* gallery */
+.gallery-sec{background:var(--bg2);border-block:1px solid var(--line)}
+.demo-note{background:var(--card);border:1.5px dashed var(--line);border-radius:14px;padding:16px 20px;font-size:15.5px;margin-bottom:30px;color:var(--muted)}
+.gal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.gal-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:0;cursor:pointer;text-align:start;font-family:inherit;color:inherit;width:100%}
+.gal-item img{width:100%;aspect-ratio:16/9.4;object-fit:cover;object-position:top}
+.gal-item img.contain{object-fit:contain;object-position:center;background:var(--dark2);aspect-ratio:4/3.4}
+:root[data-theme="light"] .gal-item img.contain{background:#eef1f4}
+.gal-item .cap{display:block;padding:14px 18px 16px;line-height:1.6}
+.gal-item .cap b{display:block;font-family:"Changa","Cairo",sans-serif;font-size:18px}
+.gal-item .cap span{color:var(--muted);font-size:14px}
+.gal-item:hover{border-color:var(--amber)}
+dialog.lightbox{border:none;padding:0;background:transparent;max-width:min(1200px,96vw);width:100%}
+dialog.lightbox::backdrop{background:rgba(8,11,15,.88)}
+.lb-box{background:var(--dark2);border-radius:16px;padding:12px;color:var(--dark-ink)}
+.lb-box img{border-radius:9px;max-width:100%;max-height:82vh;width:auto;margin:0 auto}
+.lb-cap{display:flex;align-items:center;gap:14px;padding:12px 6px 4px}
+.lb-close{margin-inline-start:auto;background:var(--amber);color:var(--amber-ink);border:none;border-radius:10px;font-family:inherit;font-weight:900;font-size:15px;padding:9px 20px;min-height:44px;cursor:pointer;flex:none}
+:root[data-theme="light"] .lb-box{background:#fff;color:#17202a}
+:root[data-theme="light"] dialog.lightbox::backdrop{background:rgba(23,32,42,.55)}
+
+/* trust */
+.trust-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px}
+.trust-card>p{font-size:17px;color:var(--muted)}
+.trust-card>p b{color:var(--ink)}
+.pilot{margin-top:26px;background:var(--dark2);border:1.5px dashed #46525f;border-radius:18px;padding:26px 24px;color:var(--dark-ink)}
+.pilot .soon{display:inline-block;border:1.5px solid #46525f;color:var(--dark-muted);font-weight:900;font-size:13px;border-radius:999px;padding:2px 14px;margin-bottom:14px}
+.pilot h3{font-size:23px;margin-bottom:8px}
+.pilot p{color:var(--dark-muted);font-size:15.5px}
+.pilot .cta-row{margin-top:20px}
+:root[data-theme="light"] .pilot{background:#fff;border-color:#c3ced8;color:#17202a}
+:root[data-theme="light"] .pilot .soon{border-color:#e3c491;color:#92400E;background:#fff8ec}
+:root[data-theme="light"] .pilot p{color:#45525f}
+
+/* faq */
+.faq-list{max-width:820px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;font-weight:800;font-size:17px;padding:18px 22px;min-height:56px;list-style:none;display:flex;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;font-family:"Changa",sans-serif;font-size:26px;color:var(--muted);flex:none;line-height:1}
+details[open] summary::after{content:"–"}
+details .ans{padding:0 22px 20px;color:var(--muted);font-size:16px}
+
+/* final cta + footer */
+.final{background:radial-gradient(800px 420px at 50% -20%,#2a3542 0,var(--dark) 60%);color:var(--dark-ink);text-align:center}
+.final h2{font-size:clamp(30px,5vw,46px);font-weight:800}
+.final .slogan{color:var(--amber-bright);font-family:"Changa","Cairo",sans-serif;font-weight:700;font-size:clamp(20px,3vw,26px);margin-top:14px}
+.final p{color:var(--dark-muted);font-size:18px;margin:16px auto 0;max-width:640px}
+.final .cta-row{justify-content:center}
+.contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;margin-top:38px;font-size:16px}
+.contact-row a{color:var(--dark-ink);text-decoration:none;font-weight:700;display:inline-flex;gap:9px;align-items:center;min-height:44px;padding:6px 4px}
+.contact-row a:hover{color:#fff;text-decoration:underline}
+.contact-row span[dir="ltr"]{white-space:nowrap}
+:root[data-theme="light"] .final{background:radial-gradient(800px 420px at 50% -20%,#fdeeda 0,#f7f9fb 62%);color:#17202a}
+:root[data-theme="light"] .final .slogan{color:#B45309}
+:root[data-theme="light"] .final p{color:#45525f}
+:root[data-theme="light"] .contact-row a{color:#17202a}
+:root[data-theme="light"] .contact-row a:hover{color:#92400E}
+footer{background:var(--dark);color:var(--dark-muted);padding:26px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:14.5px;border-top:1px solid #262f3a}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center;justify-content:space-between}
+.foot-logo{width:56px;height:56px;object-fit:contain}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.foot-links a{font-weight:800;text-decoration:underline;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+:root[data-theme="light"] footer{background:#eef2f5;color:#45525f;border-top:1px solid #d7dde3}
+:root[data-theme="light"] .foot-links a{color:#92400E}
+
+.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:60;background:#D97706;color:#231600;font-weight:900;padding:10px 18px;border-radius:10px;text-decoration:none}
+.skip:focus{top:12px}
+.wa-float{display:none}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.pain-grid,.feat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .nav-cta{display:none}
+  .nav-in{gap:8px}.brand{font-size:19px}.brand-logo{width:34px;height:34px}
+  .lang-btn{padding:6px 10px;font-size:13px}
+  .wa-float{display:inline-flex;position:fixed;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-end:16px;z-index:38;background:#D97706;color:#231600;font-weight:900;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:var(--shadow);min-height:52px;align-items:center}
+  body{padding-bottom:84px}
+}
+@media(max-width:640px){
+  section{padding:48px 0;scroll-margin-top:168px}
+  .hero{padding:44px 0 52px}
+  .tabbar-in{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px 12px}
+  .tabbar a{padding:6px 4px;font-size:14px;min-height:40px}
+  .pain-grid,.feat-grid,.gal-grid{grid-template-columns:1fr}
+  .trust-card{padding:24px 20px}
+}
+@media print{nav,.tabbar,.wa-float{display:none!important}}
 </style></head>
 <body>
-<header><img src="assets/logo.webp" alt="ConTrack"><span class="brand">ConTrack</span>
-<button class="ghost" id="langBtn" type="button">English</button>
-<button class="ghost" id="themeBtn" type="button" aria-label="Theme">☀️ فاتح</button>
-<a class="btn" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي" data-en="Book a demo">احجز عرض تجريبي</a><nav class="tabs" aria-label="أقسام الصفحة">
+<a class="skip" href="#problem" data-ar="تخطَّ إلى المحتوى" data-en="Skip to content">تخطَّ إلى المحتوى</a>
+<nav><div class="wrap nav-in">
+<a class="brand" href="#top"><img class="brand-logo" src="assets/logo.webp" alt="">Con<b>Track</b></a>
+<button class="lang-btn" id="langBtn" type="button">English</button>
+<button class="lang-btn" id="themeBtn" type="button" aria-label="Theme">☀️ فاتح</button>
+<a class="nav-cta" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي" data-en="Book a demo">احجز عرض تجريبي</a>
+</div></nav>
+<div class="tabbar"><nav class="tabbar-in" aria-label="أقسام الصفحة">
 <a href="#problem" data-ar="المشكلة" data-en="Problem">المشكلة</a>
 <a href="#solution" data-ar="الحل" data-en="Solution">الحل</a>
 <a href="#screens" data-ar="الشاشات" data-en="Screens">الشاشات</a>
 <a href="#trust" data-ar="الثقة" data-en="Trust">الثقة</a>
 <a href="#faq" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a>
 <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
-</nav></header>
-<main>
-<!-- HERO / المشكلة -->
-<section class="hero">
+</nav></div>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
 <div>
-<p class="muted" data-ar="نظام رقابة محطات الخرسانة الجاهزة" data-en="Ready-mix concrete plant control system">نظام رقابة محطات الخرسانة الجاهزة</p>
-<h1 data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</h1>
+<span class="hero-badge"><i></i><span data-ar="نظام رقابة محطات الخرسانة الجاهزة" data-en="Ready-mix concrete plant control system">نظام رقابة محطات الخرسانة الجاهزة</span></span>
+<h1><span data-ar="اللي بيضيع من عندك…" data-en="Your loss, their gain —">اللي بيضيع من عندك…</span><br><span class="hl" data-ar="بيدخل جيب غيرك" data-en="stop the drain.">بيدخل جيب غيرك</span></h1>
 <p class="lead" data-ar="اعرف فرق الأسمنت والجاز في نفس اليوم" data-en="Know your cement and diesel variance the same day">اعرف فرق الأسمنت والجاز في نفس اليوم</p>
-<p class="muted" data-ar="بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول." data-en="A missing ticket, a changed weight, short diesel — and you are the last to know. ConTrack keeps tickets, materials and diesel recorded and visible as work is entered.">بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول.</p>
-<p><a class="btn" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي على واتساب" data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</a>
-<a class="btn ghost" href="#screens" data-ar="شوف الشاشات" data-en="See the screens">شوف الشاشات</a></p>
+<p class="sub" data-ar="بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول." data-en="A missing ticket, a changed weight, short diesel — and you are the last to know. ConTrack keeps tickets, materials and diesel recorded and visible as work is entered.">بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول.</p>
+<div class="cta-row">
+<a class="btn btn-wa" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي على واتساب" data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</a>
+<a class="btn btn-ghost" href="#screens" data-ar="شوف الشاشات" data-en="See the screens">شوف الشاشات</a>
 </div>
-<figure style="margin:0"><div class="frame"><img width="1440" height="810" src="assets/hero-dashboard.webp" alt="لوحة مالك الشركة متعددة المحطات في ConTrack" fetchpriority="high"></div><figcaption class="muted" style="font-size:14px;margin-top:8px" data-ar="لقطة من نسخة تجريبية ببيانات للعرض فقط." data-en="Screenshot from a demo with sample data only.">لقطة من نسخة تجريبية ببيانات للعرض فقط.</figcaption></figure>
-</section>
+</div>
+<figure style="margin:0"><div class="shot-frame"><img width="1440" height="810" src="assets/hero-dashboard.webp" alt="لوحة مالك الشركة متعددة المحطات في ConTrack" fetchpriority="high"></div><figcaption class="shot-cap" data-ar="لقطة من نسخة تجريبية ببيانات للعرض فقط." data-en="Screenshot from a demo with sample data only.">لقطة من نسخة تجريبية ببيانات للعرض فقط.</figcaption></figure>
+</div></header>
+<div class="hazard"></div>
 
-<section id="problem"><h2 data-ar="المشكلة" data-en="The problem">المشكلة</h2>
-<div class="grid">
-<div class="card"><h3 data-ar="الورق بيخبي" data-en="Paper hides">الورق بيخبي</h3><p class="muted" data-ar="بونات ورقية وتلفونات، والفرق بيبان آخر الشهر بعد ما يبقى صعب تعرف راح فين." data-en="Paper tickets and phone calls; variance shows at month-end, too late to trace.">بونات ورقية وتلفونات، والفرق بيبان آخر الشهر بعد ما يبقى صعب تعرف راح فين.</p></div>
-<div class="card"><h3 data-ar="رقم من شخص واحد" data-en="One-person numbers">رقم من شخص واحد</h3><p class="muted" data-ar="الكمية بتتكتب مرة واحدة ومن شخص واحد، فأي غلطة أو تلاعب بيعدي." data-en="Quantities written once by one person, so errors or manipulation pass.">الكمية بتتكتب مرة واحدة ومن شخص واحد، فأي غلطة أو تلاعب بيعدي.</p></div>
-<div class="card"><h3 data-ar="مفيش صورة كاملة" data-en="No full picture">مفيش صورة كاملة</h3><p class="muted" data-ar="الصوامع والجاز والأسطول والحضور في دفاتر متفرقة، والمالك شايف أجزاء بس." data-en="Silos, diesel, fleet and attendance in scattered notebooks.">الصوامع والجاز والأسطول والحضور في دفاتر متفرقة، والمالك شايف أجزاء بس.</p></div>
+<main>
+<section id="problem"><div class="wrap">
+<div class="sec-head"><h2 data-ar="المشكلة" data-en="The problem">المشكلة</h2></div>
+<div class="pain-grid">
+<div class="pain"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div><h3 data-ar="الورق بيخبي" data-en="Paper hides">الورق بيخبي</h3><p data-ar="بونات ورقية وتلفونات، والفرق بيبان آخر الشهر بعد ما يبقى صعب تعرف راح فين." data-en="Paper tickets and phone calls; variance shows at month-end, too late to trace.">بونات ورقية وتلفونات، والفرق بيبان آخر الشهر بعد ما يبقى صعب تعرف راح فين.</p></div>
+<div class="pain"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div><h3 data-ar="رقم من شخص واحد" data-en="One-person numbers">رقم من شخص واحد</h3><p data-ar="الكمية بتتكتب مرة واحدة ومن شخص واحد، فأي غلطة أو تلاعب بيعدي." data-en="Quantities written once by one person, so errors or manipulation pass.">الكمية بتتكتب مرة واحدة ومن شخص واحد، فأي غلطة أو تلاعب بيعدي.</p></div>
+<div class="pain"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><h3 data-ar="مفيش صورة كاملة" data-en="No full picture">مفيش صورة كاملة</h3><p data-ar="الصوامع والجاز والأسطول والحضور في دفاتر متفرقة، والمالك شايف أجزاء بس." data-en="Silos, diesel, fleet and attendance in scattered notebooks.">الصوامع والجاز والأسطول والحضور في دفاتر متفرقة، والمالك شايف أجزاء بس.</p></div>
+</div></div></section>
+
+<section id="solution" class="solution-sec"><div class="wrap">
+<div class="sec-head"><h2 data-ar="الحل" data-en="The solution">الحل</h2></div>
+<div class="feat-grid">
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3 data-ar="تحقق ثنائي" data-en="Dual verification">تحقق ثنائي</h3><p data-ar="الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد." data-en="Key quantities are entered independently by two people; mismatches surface to management before approval.">الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3 data-ar="أرصدة محسوبة" data-en="Calculated balances">أرصدة محسوبة</h3><p data-ar="رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت." data-en="Each material balance calculated from supply and consumption, with variance vs last count on the card.">رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M15 9h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V9l-3-3M7 7h6v4H7z"/></svg></div><h3 data-ar="رقابة وقود وأسطول" data-en="Fuel and fleet control">رقابة وقود وأسطول</h3><p data-ar="رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم." data-en="Diesel receipt control by weight and density, plus fleet and attendance tracking.">رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم.</p></div>
+</div></div></section>
+
+<section id="screens" class="gallery-sec"><div class="wrap">
+<div class="sec-head"><h2 data-ar="الشاشات" data-en="Screens">الشاشات</h2></div>
+<p class="demo-note" data-ar="لقطات من نسخة تجريبية ببيانات للعرض فقط — ليست عملاء أو شركاء أو نتائج تشغيل فعلية. اضغط أي شاشة لتكبيرها." data-en="Screenshots from a demo with sample data only — not real customers, partners or operating results. Click any screen to enlarge.">لقطات من نسخة تجريبية ببيانات للعرض فقط — ليست عملاء أو شركاء أو نتائج تشغيل فعلية. اضغط أي شاشة لتكبيرها.</p>
+<div class="gal-grid" id="shots"></div>
 </div></section>
 
-<section id="solution"><h2 data-ar="الحل" data-en="The solution">الحل</h2>
-<div class="grid">
-<div class="card"><h3 data-ar="تحقق ثنائي" data-en="Dual verification">تحقق ثنائي</h3><p class="muted" data-ar="الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد." data-en="Key quantities are entered independently by two people; mismatches surface to management before approval.">الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد.</p></div>
-<div class="card"><h3 data-ar="أرصدة محسوبة" data-en="Calculated balances">أرصدة محسوبة</h3><p class="muted" data-ar="رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت." data-en="Each material balance calculated from supply and consumption, with variance vs last count on the card.">رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت.</p></div>
-<div class="card"><h3 data-ar="رقابة وقود وأسطول" data-en="Fuel and fleet control">رقابة وقود وأسطول</h3><p class="muted" data-ar="رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم." data-en="Diesel receipt control by weight and density, plus fleet and attendance tracking.">رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم.</p></div>
-</div></section>
-
-<section id="screens"><h2 data-ar="الشاشات" data-en="Screens">الشاشات</h2>
-<p class="muted" data-ar="لقطات من نسخة تجريبية ببيانات للعرض فقط — ليست عملاء أو شركاء أو نتائج تشغيل فعلية." data-en="Screenshots from a demo with sample data only — not real customers, partners or operating results.">لقطات من نسخة تجريبية ببيانات للعرض فقط — ليست عملاء أو شركاء أو نتائج تشغيل فعلية.</p>
-<div class="grid" id="shots"></div></section>
-
-<section id="trust"><h2 data-ar="مين ورا ConTrack" data-en="Who is behind ConTrack">مين ورا ConTrack</h2>
-<div class="card">
+<section id="trust"><div class="wrap">
+<div class="sec-head"><h2 data-ar="مين ورا ConTrack" data-en="Who is behind ConTrack">مين ورا ConTrack</h2></div>
+<div class="trust-card">
 <p data-ar="أنا م. أحمد ياسر عزت، مهندس مدني اشتغلت في المواقع والخوازيق ومحطات الخلط، وعارف مشاكل المحطة من جواها مش من المكتب. بعدها تخصصت في نظم المعلومات الجغرافية وتطوير البرمجيات، وبنيت ConTrack عشان يحل المشاكل اللي شفتها بنفسي: البون اللي بيضيع، والفرق اللي بيبان متأخر، والرقم اللي بيعدي من شخص واحد." data-en="I am Eng. Ahmed Yasser Ezzat, a civil engineer who worked on sites, piling and batching plants, and knows plant problems from inside — not from an office. I later specialised in GIS and software development, and built ConTrack for the problems I saw myself.">أنا م. أحمد ياسر عزت، مهندس مدني اشتغلت في المواقع والخوازيق ومحطات الخلط، وعارف مشاكل المحطة من جواها مش من المكتب. بعدها تخصصت في نظم المعلومات الجغرافية وتطوير البرمجيات، وبنيت ConTrack عشان يحل المشاكل اللي شفتها بنفسي: البون اللي بيضيع، والفرق اللي بيبان متأخر، والرقم اللي بيعدي من شخص واحد.</p>
+<div class="pilot">
+<span class="soon" data-ar="ابدأ صغير" data-en="Start small">ابدأ صغير</span>
 <h3 data-ar="تجربة على محطة واحدة" data-en="Trial on one plant">تجربة على محطة واحدة</h3>
-<p class="muted" data-ar="ابدأ بمحطة واحدة: إعداد معايا، وتدريب ودعم أول أسبوع، وشوفه شغال على بياناتك قبل ما توسع لباقي المحطات. مدة التجربة وسعرها بنتفق عليهم قبل البدء." data-en="Start with one plant: setup with me, training and first-week support, see it on your data before expanding. Trial duration and price agreed before starting.">ابدأ بمحطة واحدة: إعداد معايا، وتدريب ودعم أول أسبوع، وشوفه شغال على بياناتك قبل ما توسع لباقي المحطات. مدة التجربة وسعرها بنتفق عليهم قبل البدء.</p>
-<p><a class="btn" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="كلمني واتساب 01011541109" data-en="WhatsApp me 01011541109">كلمني واتساب 01011541109</a></p>
-</div></section>
+<p data-ar="ابدأ بمحطة واحدة: إعداد معايا، وتدريب ودعم أول أسبوع، وشوفه شغال على بياناتك قبل ما توسع لباقي المحطات. مدة التجربة وسعرها بنتفق عليهم قبل البدء." data-en="Start with one plant: setup with me, training and first-week support, see it on your data before expanding. Trial duration and price agreed before starting.">ابدأ بمحطة واحدة: إعداد معايا، وتدريب ودعم أول أسبوع، وشوفه شغال على بياناتك قبل ما توسع لباقي المحطات. مدة التجربة وسعرها بنتفق عليهم قبل البدء.</p>
+<div class="cta-row"><a class="btn btn-wa" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="كلمني واتساب 01011541109" data-en="WhatsApp me 01011541109">كلمني واتساب 01011541109</a></div>
+</div>
+</div></div></section>
 
-<section id="faq"><h2 data-ar="أسئلة الشراء" data-en="Buying questions">أسئلة الشراء</h2>
-<details><summary data-ar="السعر كام؟" data-en="What does it cost?">السعر كام؟</summary><p class="muted" data-ar="اشتراك سنوي حسب عدد المحطات وعدد المستخدمين، والسعر النهائي بعد معاينة محطتك وفهم حجم التشغيل. مفيش سعر موحد معلن لأن كل شركة حجمها مختلف." data-en="Annual subscription based on number of plants and users; final price after seeing your plant and operation size.">اشتراك سنوي حسب عدد المحطات وعدد المستخدمين، والسعر النهائي بعد معاينة محطتك وفهم حجم التشغيل. مفيش سعر موحد معلن لأن كل شركة حجمها مختلف.</p></details>
-<details><summary data-ar="لو النت قطع؟" data-en="What if the internet cuts?">لو النت قطع؟</summary><p class="muted" data-ar="التشغيل الافتراضي سحابي وبيحتاج نت. لو محطتك النت فيها ضعيف أو عايز البيانات عندك، فيه خيار تشغيل محلي على سيرفر الشركة. النظام مش بيشتغل أوفلاين من غير سيرفر، وده بنحدده معاك قبل الإعداد حسب ظروف محطتك." data-en="Default is cloud and needs internet. If connectivity is weak or you want data on-site, there is a local on-premise server option. It does not run offline without a server; we decide this with you before setup.">التشغيل الافتراضي سحابي وبيحتاج نت. لو محطتك النت فيها ضعيف أو عايز البيانات عندك، فيه خيار تشغيل محلي على سيرفر الشركة. النظام مش بيشتغل أوفلاين من غير سيرفر، وده بنحدده معاك قبل الإعداد حسب ظروف محطتك.</p></details>
-<details><summary data-ar="البيانات ملك مين؟" data-en="Who owns the data?">البيانات ملك مين؟</summary><p class="muted" data-ar="بيانات شركتك ملكك. كل شركة بياناتها معزولة عن غيرها، وصلاحيات كل دور محددة، وتقاريرك تقدر تصدرها إكسل. بنتفق من الأول على النسخ الاحتياطي وطريقة تسليم البيانات لو وقفت الاشتراك." data-en="Your company data is yours. Each company is isolated, role permissions are defined, reports export to Excel. Backup and data handover terms agreed upfront.">بيانات شركتك ملكك. كل شركة بياناتها معزولة عن غيرها، وصلاحيات كل دور محددة، وتقاريرك تقدر تصدرها إكسل. بنتفق من الأول على النسخ الاحتياطي وطريقة تسليم البيانات لو وقفت الاشتراك.</p></details>
-<details><summary data-ar="التدريب بياخد قد إيه؟" data-en="How long is training?">التدريب بياخد قد إيه؟</summary><p class="muted" data-ar="التدريب جزء من الإعداد: بنجهز المحطة والمستخدمين والأدوار معاك، وبندرب كل دور على شاشته، والدعم شغال أول أسبوع تشغيل. المدة الدقيقة حسب عدد المستخدمين والمحطات، وبنتفق عليها قبل البدء." data-en="Training is part of setup: plant, users and roles configured with you, each role trained on its screens, support through the first operating week. Exact duration depends on users and plants, agreed before starting.">التدريب جزء من الإعداد: بنجهز المحطة والمستخدمين والأدوار معاك، وبندرب كل دور على شاشته، والدعم شغال أول أسبوع تشغيل. المدة الدقيقة حسب عدد المستخدمين والمحطات، وبنتفق عليها قبل البدء.</p></details>
-</section>
+<section id="faq"><div class="wrap">
+<div class="sec-head"><h2 data-ar="أسئلة الشراء" data-en="Buying questions">أسئلة الشراء</h2></div>
+<div class="faq-list">
+<details><summary data-ar="السعر كام؟" data-en="What does it cost?">السعر كام؟</summary><p class="ans" data-ar="اشتراك سنوي حسب عدد المحطات وعدد المستخدمين، والسعر النهائي بعد معاينة محطتك وفهم حجم التشغيل. مفيش سعر موحد معلن لأن كل شركة حجمها مختلف." data-en="Annual subscription based on number of plants and users; final price after seeing your plant and operation size.">اشتراك سنوي حسب عدد المحطات وعدد المستخدمين، والسعر النهائي بعد معاينة محطتك وفهم حجم التشغيل. مفيش سعر موحد معلن لأن كل شركة حجمها مختلف.</p></details>
+<details><summary data-ar="لو النت قطع؟" data-en="What if the internet cuts?">لو النت قطع؟</summary><p class="ans" data-ar="التشغيل الافتراضي سحابي وبيحتاج نت. لو محطتك النت فيها ضعيف أو عايز البيانات عندك، فيه خيار تشغيل محلي على سيرفر الشركة. النظام مش بيشتغل أوفلاين من غير سيرفر، وده بنحدده معاك قبل الإعداد حسب ظروف محطتك." data-en="Default is cloud and needs internet. If connectivity is weak or you want data on-site, there is a local on-premise server option. It does not run offline without a server; we decide this with you before setup.">التشغيل الافتراضي سحابي وبيحتاج نت. لو محطتك النت فيها ضعيف أو عايز البيانات عندك، فيه خيار تشغيل محلي على سيرفر الشركة. النظام مش بيشتغل أوفلاين من غير سيرفر، وده بنحدده معاك قبل الإعداد حسب ظروف محطتك.</p></details>
+<details><summary data-ar="البيانات ملك مين؟" data-en="Who owns the data?">البيانات ملك مين؟</summary><p class="ans" data-ar="بيانات شركتك ملكك. كل شركة بياناتها معزولة عن غيرها، وصلاحيات كل دور محددة، وتقاريرك تقدر تصدرها إكسل. بنتفق من الأول على النسخ الاحتياطي وطريقة تسليم البيانات لو وقفت الاشتراك." data-en="Your company data is yours. Each company is isolated, role permissions are defined, reports export to Excel. Backup and data handover terms agreed upfront.">بيانات شركتك ملكك. كل شركة بياناتها معزولة عن غيرها، وصلاحيات كل دور محددة، وتقاريرك تقدر تصدرها إكسل. بنتفق من الأول على النسخ الاحتياطي وطريقة تسليم البيانات لو وقفت الاشتراك.</p></details>
+<details><summary data-ar="التدريب بياخد قد إيه؟" data-en="How long is training?">التدريب بياخد قد إيه؟</summary><p class="ans" data-ar="التدريب جزء من الإعداد: بنجهز المحطة والمستخدمين والأدوار معاك، وبندرب كل دور على شاشته، والدعم شغال أول أسبوع تشغيل. المدة الدقيقة حسب عدد المستخدمين والمحطات، وبنتفق عليها قبل البدء." data-en="Training is part of setup: plant, users and roles configured with you, each role trained on its screens, support through the first operating week. Exact duration depends on users and plants, agreed before starting.">التدريب جزء من الإعداد: بنجهز المحطة والمستخدمين والأدوار معاك، وبندرب كل دور على شاشته، والدعم شغال أول أسبوع تشغيل. المدة الدقيقة حسب عدد المستخدمين والمحطات، وبنتفق عليها قبل البدء.</p></details>
+</div></div></section>
 
-<section id="contact"><h2 data-ar="التواصل" data-en="Contact">التواصل</h2>
-<div class="card">
+<section id="contact" class="final"><div class="wrap">
+<h2 data-ar="التواصل" data-en="Contact">التواصل</h2>
+<p class="slogan" data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</p>
 <p><strong>م. أحمد ياسر عزت</strong></p>
-<p><a data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener">WhatsApp: 01011541109</a><br>
-<a href="tel:+201011541109">اتصال: 01011541109</a><br>
-<a href="mailto:ahmedy1902@gmail.com">ahmedy1902@gmail.com</a><br>
-<a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener">LinkedIn: ahmed-y-ezzat</a><br>
-<a href="https://ahmedy1902.github.io/Con-Track/">ahmedy1902.github.io/Con-Track</a></p>
+<div class="cta-row"><a class="btn btn-wa" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي على واتساب" data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</a></div>
+<div class="contact-row">
+<a data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener">WhatsApp: <span dir="ltr">01011541109</span></a>
+<a href="tel:+201011541109"><span data-ar="اتصال:" data-en="Call:">اتصال:</span> <span dir="ltr">01011541109</span></a>
+<a href="mailto:ahmedy1902@gmail.com">ahmedy1902@gmail.com</a>
+<a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener">LinkedIn: ahmed-y-ezzat</a>
+<a href="https://ahmedy1902.github.io/Con-Track/">ahmedy1902.github.io/Con-Track</a>
+</div>
 </div></section>
 </main>
-<footer>ConTrack — <span data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</span></footer>
+<div class="hazard"></div>
+<footer><div class="wrap foot-in">
+<img class="foot-logo" src="assets/logo.webp" alt="ConTrack">
+<span>ConTrack — <span data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</span></span>
+<span class="foot-links">
+<a data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener">WhatsApp <span dir="ltr">01011541109</span></a>
+<a href="mailto:ahmedy1902@gmail.com">ahmedy1902@gmail.com</a>
+<a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener">LinkedIn</a>
+</span>
+</div></footer>
 <a class="wa-float" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot"><div class="lb-box"><img id="lbImg" alt=""><div class="lb-cap"><p id="lbCap"></p><button class="lb-close" id="lbClose" type="button" data-ar="إغلاق" data-en="Close">إغلاق</button></div></div></dialog>
 <script>
 const shots=[
 ['hero-dashboard.webp','كل محطاتك في شاشة واحدة','All your plants on one screen','لوحة مالك الشركة','Owner dashboard'],
@@ -126,20 +321,24 @@ const shots=[
 ['staff.webp','مين حضر ومين اشتغل','Who attended, who worked','الحضور والطاقم','Attendance and staff'],
 ['driver.webp','السائق شايف بونه بس','The driver sees only his ticket','مقصورة السائق على الموبايل','Driver mobile cockpit']];
 let lang='ar';
-function renderShots(){document.getElementById('shots').innerHTML=shots.map(s=>`<article class="shot${(s[0]=='driver.webp'||s[0]=='staff.webp')?' tall':''}"><img width="1440" height="810" src="assets/${s[0]}" alt="${lang=='ar'?s[3]:s[4]}" loading="lazy"><div><h3>${lang=='ar'?s[1]:s[2]}</h3><p class="muted">${lang=='ar'?s[3]:s[4]}</p></div></article>`).join('')}
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+function renderShots(){document.getElementById('shots').innerHTML=shots.map((s,i)=>`<button type="button" class="gal-item" data-i="${i}"><img class="${(s[0]=='driver.webp'||s[0]=='staff.webp')?'contain':''}" width="1440" height="810" src="assets/${s[0]}" alt="${lang=='ar'?s[3]:s[4]}" loading="lazy"><span class="cap"><b>${lang=='ar'?s[1]:s[2]}</b><span>${lang=='ar'?s[3]:s[4]}</span></span></button>`).join('');
+document.querySelectorAll('.gal-item').forEach(el=>el.onclick=()=>{const s=shots[+el.dataset.i];lbImg.src='assets/'+s[0];lbImg.alt=lang=='ar'?s[3]:s[4];lbCap.textContent=(lang=='ar'?s[1]:s[2])+' — '+(lang=='ar'?s[3]:s[4]);lb.showModal()})}
 renderShots();
+document.getElementById('lbClose').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 const root=document.documentElement;
 try{if(localStorage.contrackTheme)root.dataset.theme=localStorage.contrackTheme}catch(e){}
 const themeBtn=document.getElementById('themeBtn');
-function paintTheme(){themeBtn.textContent=root.dataset.theme=='dark'?'☀️ فاتح':'🌙 غامق'}
+function paintTheme(){themeBtn.textContent=root.dataset.theme=='dark'?(lang=='ar'?'☀️ فاتح':'☀️ Light'):(lang=='ar'?'🌙 غامق':'🌙 Dark')}
 paintTheme();
 themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme=='dark'?'light':'dark';try{localStorage.contrackTheme=root.dataset.theme}catch(e){}paintTheme()};
 document.getElementById('langBtn').onclick=e=>{lang=lang=='ar'?'en':'ar';root.lang=lang;root.dir=lang=='ar'?'rtl':'ltr';e.target.textContent=lang=='ar'?'English':'عربي';document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);renderShots();paintTheme()};
 // Sticky anchor tabs: highlight section in view (same page, no tab panels).
-const tabLinks=[...document.querySelectorAll('.tabs a')];
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabLinks.forEach(a=>{const on=a.hash=='#'+e.target.id;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','location');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')})}})},{rootMargin:'-35% 0px -55% 0px'});
+const tabLinks=[...document.querySelectorAll('.tabbar a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabLinks.forEach(a=>{const on=a.hash=='#'+e.target.id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}})},{rootMargin:'-35% 0px -55% 0px'});
 ['problem','solution','screens','trust','faq','contact'].forEach(id=>io.observe(document.getElementById(id)));
-addEventListener('scroll',()=>{if(scrollY<300)tabLinks.forEach(a=>a.classList.remove('active'));if(innerHeight+scrollY>=document.body.scrollHeight-4){tabLinks.forEach(a=>a.classList.toggle('active',a.hash=='#contact'))}},{passive:true});
+addEventListener('scroll',()=>{if(scrollY<300)tabLinks.forEach(a=>{a.classList.remove('active');a.removeAttribute('aria-current')});if(innerHeight+scrollY>=document.body.scrollHeight-4){tabLinks.forEach(a=>{const on=a.hash=='#contact';a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}},{passive:true});
 // WhatsApp click counting: local counter + analytics event if Ahmed enables GA/Plausible above.
 document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',()=>{
  let n=1;try{n=+(localStorage.contrackWaClicks||0)+1;localStorage.contrackWaClicks=n}catch(e){}
