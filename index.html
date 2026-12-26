@@ -1,164 +1,209 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark">
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك</title>
-<meta name="description" content="ConTrack نظام رقابة محطات الخرسانة الجاهزة: اعرف فرق الأسمنت والجاز في نفس اليوم.">
-<meta property="og:title" content="ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك">
-<meta property="og:description" content="اعرف فرق الأسمنت والجاز في نفس اليوم. رقابة البونات والخامات والوقود والتقارير لمحطات الخرسانة الجاهزة.">
-<meta property="og:image" content="https://ahmedy1902.github.io/Con-Track/assets/og-image.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك"><meta property="og:locale" content="ar_EG">
-<meta property="og:url" content="https://ahmedy1902.github.io/Con-Track/">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/logo.webp">
-<link rel="canonical" href="https://ahmedy1902.github.io/Con-Track/">
-<meta name="theme-color" content="#141a21">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ahmedy1902.github.io/Con-Track/assets/og-image.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Changa:wght@500;600;700;800&display=swap" rel="stylesheet">
-<!-- ANALYTICS: Ahmed — put your GA4 Measurement ID or Plausible domain here to enable. No ID = no tracking, no cookies.
-     window.CONTRACK_GA_ID = 'G-XXXXXXXXXX'; -->
-<script>window.CONTRACK_GA_ID='';window.CONTRACK_PLAUSIBLE_DOMAIN='';try{if(localStorage.contrackTheme)document.documentElement.dataset.theme=localStorage.contrackTheme}catch(e){}</script>
+<meta charset="utf-8" />
+<script>(function(){try{var t=localStorage.getItem("contrack-theme");if(t!=="light"&&t!=="dark")t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك. نظام عربي أولاً لإدارة محطات الخرسانة الجاهزة: بونات الصب، توريد الخامات، رقابة الوقود، الأسطول والتقارير." />
+<link rel="icon" type="image/png" href="img/7b9c9fe6.webp" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:title" content="ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك" />
+<meta property="og:description" content="اللي بيضيع من عندك… بيدخل جيب غيرك. نظام عربي أولاً لمحطات الخرسانة الجاهزة في مصر: بونات الصب، توريد الخامات وأرصدة الصوامع، رقابة الوقود، الأسطول والتقارير — بتحقق ثنائي بالإدخال المستقل." />
+<meta property="og:url" content="https://ahmedy1902.github.io/Con-Track/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:image" content="https://ahmedy1902.github.io/Con-Track/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<link rel="canonical" href="https://ahmedy1902.github.io/Con-Track/" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ConTrack","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ar","slogan":"اللي بيضيع من عندك… بيدخل جيب غيرك","description":"اللي بيضيع من عندك… بيدخل جيب غيرك. نظام عربي أولاً لإدارة محطات الخرسانة الجاهزة: بونات الصب، توريد الخامات، رقابة الوقود، الأسطول والتقارير.","url":"https://ahmedy1902.github.io/Con-Track/","author":{"@type":"Person","name":"Ahmed Yasser Ezzat","email":"ahmedy1902@gmail.com"}}</script>
+<title>ConTrack — اللي بيضيع من عندك… بيدخل جيب غيرك | إدارة محطات الخرسانة الجاهزة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Changa:wght@500;600;700;800&display=swap" rel="stylesheet" />
 <style>
-/* Visual system restored from the pre-scroll tabbed version (site-tabs-20261226):
-   charcoal + amber, Cairo/Changa, hazard stripe, rich cards — sales content unchanged. */
-:root{color-scheme:dark;
-  --bg:#10151b;--bg2:#151c24;--card:#1a222c;--ink:#eef2f5;--muted:#a7b3bf;
-  --line:#2c3742;--amber:#D97706;--amber-ink:#231600;--amber-bright:#F59E0B;
-  --green:#57ab5a;--dark:#0b0f14;--dark2:#121922;--dark-ink:#f2f4f6;--dark-muted:#aeb9c4;
-  --chip:#232e39;--shadow:0 18px 44px rgba(0,0,0,.45)}
-:root[data-theme="light"]{color-scheme:light;
-  --bg:#f4f6f8;--bg2:#e9edf1;--card:#ffffff;--ink:#17202a;--muted:#45525f;
-  --line:#d7dde3;--amber:#D97706;--green:#146C2E;--dark:#141a21;--dark2:#1c242e;
-  --chip:#eef1f4;--shadow:0 18px 44px rgba(20,26,33,.16)}
+:root{
+  color-scheme:light dark;
+  --bg:#eceef0; --bg2:#e2e5e8; --card:#ffffff; --ink:#17202a; --muted:#55606c;
+  --line:#cfd5db; --amber:#D97706; --amber-ink:#231600;
+  --green:#146C2E; --dark:#141a21; --dark2:#1c242e;
+  --dark-ink:#f2f4f6; --dark-muted:#aeb9c4; --chip:#eef1f4;
+  --shadow:0 18px 44px rgba(20,26,33,.16);
+}
+:root[data-theme="dark"]{
+    --bg:#10151b; --bg2:#151c24; --card:#1a222c; --ink:#eef2f5; --muted:#a7b3bf;
+    --line:#2c3742; --amber:#D97706; --green:#146C2E; --dark:#0b0f14; --dark2:#121922; --chip:#232e39;
+    --shadow:0 18px 44px rgba(0,0,0,.45);
+  }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-html,body{overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,sans-serif;line-height:1.75}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,sans-serif;line-height:1.75;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 h1,h2,h3{font-family:"Changa","Cairo",sans-serif;line-height:1.35;margin:0}
-p{margin:0}a{color:inherit}img{max-width:100%;display:block}
-:focus-visible{outline:3px solid #FBBF24;outline-offset:2px}
-:root[data-theme="light"] :focus-visible{outline-color:#B45309}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-section{padding:72px 0;scroll-margin-top:128px}
+section{padding:72px 0}
 .sec-head{max-width:760px;margin-bottom:36px}
 .sec-head h2{font-size:clamp(28px,4.4vw,42px);font-weight:700}
-.sec-head h2::after{content:"";display:block;width:72px;height:5px;border-radius:3px;background:var(--amber);margin-top:12px}
-.sec-head p{color:var(--muted);margin-top:14px;font-size:17px}
-.hazard{height:8px;background:repeating-linear-gradient(45deg,#D97706 0 16px,#141a21 16px 32px)}
-:root[data-theme="light"] .hazard{background:repeating-linear-gradient(45deg,#D97706 0 16px,#f3d9ae 16px 32px)}
+.sec-head p{color:var(--muted);margin-top:10px;font-size:17px}
+.hazard{height:8px;background:repeating-linear-gradient(45deg,#46525f 0 16px,#141a21 16px 32px)}
 
-/* nav + anchor tabs (old tabbar look, same-page anchors) */
+/* nav */
 nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--dark) 92%,transparent);backdrop-filter:blur(8px);color:var(--dark-ink)}
-.nav-in{display:flex;align-items:center;gap:14px;min-height:60px}
-.brand{display:inline-flex;align-items:center;gap:10px;font-family:"Changa",sans-serif;font-weight:800;font-size:24px;letter-spacing:.4px;text-decoration:none;white-space:nowrap;margin-inline-end:auto}
-.brand b{color:#F59E0B}
-.brand-logo{width:42px;height:42px;object-fit:contain;flex:none;border-radius:10px}
-.lang-btn{background:transparent;border:1.5px solid #46525f;color:var(--dark-ink);border-radius:999px;font-family:inherit;font-weight:800;font-size:14px;padding:6px 16px;min-height:40px;cursor:pointer;white-space:nowrap}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:60px;position:relative}
+.brand{font-family:"Changa",sans-serif;font-weight:800;font-size:24px;letter-spacing:.4px;text-decoration:none;white-space:nowrap}
+.nav-links{display:flex;gap:4px;margin-inline-start:auto}
+.nav-links a{text-decoration:none;color:var(--dark-muted);font-weight:700;font-size:15px;padding:8px 10px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:#fff}
+.lang-btn{background:transparent;border:1.5px solid #46525f;color:var(--dark-ink);border-radius:999px;
+  font-family:inherit;font-weight:800;font-size:14px;padding:6px 16px;min-height:40px;cursor:pointer;white-space:nowrap}
 .lang-btn:hover{border-color:#fff;color:#fff}
-.nav-cta{background:var(--amber);color:var(--amber-ink);text-decoration:none;font-weight:900;border-radius:999px;padding:8px 20px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap}
-.nav-cta:hover{filter:brightness(1.08)}
-.tabbar{position:sticky;top:60px;z-index:39;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #262f3a}
-.tabbar-in{display:flex;gap:6px;padding:8px 20px;max-width:1180px;margin:0 auto}
-.tabbar a{flex:1;text-align:center;background:transparent;border:1.5px solid transparent;color:var(--dark-muted);font-weight:800;font-size:15.5px;padding:8px 10px;min-height:44px;border-radius:999px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}
-.tabbar a:hover{color:#fff}
-.tabbar a.active{background:#D97706;color:#231600}
-:root[data-theme="light"] nav{background:rgba(255,255,255,.94);color:#17202a;border-bottom:1px solid #d7dde3;box-shadow:0 2px 14px rgba(20,26,33,.07)}
-:root[data-theme="light"] .brand{color:#17202a}
-:root[data-theme="light"] .brand b{color:#B45309}
-:root[data-theme="light"] .lang-btn{border-color:#b9c4cf;color:#17202a;background:#fff}
-:root[data-theme="light"] .lang-btn:hover{border-color:#B45309;color:#92400E}
-:root[data-theme="light"] .tabbar{background:rgba(255,255,255,.96);border-top:none;border-bottom:1px solid #d7dde3;box-shadow:0 4px 16px rgba(20,26,33,.06)}
-:root[data-theme="light"] .tabbar a{color:#45525f}
-:root[data-theme="light"] .tabbar a:hover{color:#92400E;background:#fdf3e3}
-:root[data-theme="light"] .tabbar a.active{background:#D97706;color:#231600}
+.menu-btn{display:none;background:transparent;border:1.5px solid #46525f;color:var(--dark-ink);border-radius:10px;min-width:44px;min-height:44px;cursor:pointer;align-items:center;justify-content:center;padding:8px}
+.menu-btn:hover{border-color:#fff;color:#fff}
+@media(max-width:860px){
+  .nav-in{gap:10px}
+  .menu-btn{display:inline-flex;margin-inline-start:auto}
+  .nav-links{display:none;position:absolute;top:100%;inset-inline-start:0;inset-inline-end:0;flex-direction:column;gap:2px;background:var(--dark);padding:10px 20px 16px;border-top:1px solid #262f3a;box-shadow:var(--shadow);z-index:41}
+  .nav-links.open{display:flex}
+  .nav-links a{min-height:44px;font-size:16px}
+}
 
 /* hero */
 .hero{background:radial-gradient(900px 480px at 85% -10%,#2a3542 0,var(--dark) 55%);color:var(--dark-ink);padding:64px 0 76px}
 .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #46525f;color:var(--dark-muted);border-radius:999px;padding:4px 16px;font-weight:800;font-size:14.5px;margin-bottom:20px}
-.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--amber-bright);flex:none}
-.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;overflow-wrap:break-word}
-.hero h1 .hl{color:var(--amber-bright)}
-.hero .lead{color:var(--amber-bright);font-family:"Changa","Cairo",sans-serif;font-weight:700;font-size:clamp(20px,3vw,27px);margin-top:16px}
-.hero .sub{color:var(--dark-muted);font-size:18.5px;margin-top:14px;max-width:560px}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #46525f;color:var(--dark-muted);
+  border-radius:999px;padding:4px 16px;font-weight:800;font-size:14.5px;margin-bottom:20px}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--dark-muted);flex:none}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800}
+.hero .sub{color:var(--dark-muted);font-size:18.5px;margin-top:18px;max-width:560px}
 .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:17px;border-radius:14px;padding:13px 26px;min-height:54px;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:17px;
+  border-radius:14px;padding:13px 26px;min-height:54px;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn svg{flex:none}
 .btn-wa{background:var(--amber);color:var(--amber-ink)}
-.btn-wa:hover{filter:brightness(1.08)}
+.btn-wa:hover{background:var(--amber);filter:brightness(1.08)}
 .btn-ghost{border-color:#46525f;color:var(--dark-ink);background:transparent}
 .btn-ghost:hover{border-color:#fff;color:#fff}
+.btn .num{direction:ltr;unicode-bidi:isolate}
+.hero-note{color:var(--dark-muted);font-size:14.5px;margin-top:16px}
 .shot-frame{background:var(--dark2);border:1px solid #333f4c;border-radius:16px;padding:10px;box-shadow:var(--shadow)}
 .shot-frame img{border-radius:9px;width:100%}
 .shot-cap{color:var(--dark-muted);font-size:13.5px;margin-top:12px;text-align:center}
-:root[data-theme="light"] .hero{background:radial-gradient(900px 480px at 85% -10%,#fdeeda 0,#f7f9fb 58%);color:#17202a}
-:root[data-theme="light"] .hero-badge{border-color:#e3c491;color:#92400E;background:#fff8ec}
-:root[data-theme="light"] .hero h1 .hl,:root[data-theme="light"] .hero .lead{color:#B45309}
-:root[data-theme="light"] .hero .sub{color:#45525f}
-:root[data-theme="light"] .btn-ghost{border-color:#b9c4cf;color:#17202a;background:#fff}
-:root[data-theme="light"] .btn-ghost:hover{border-color:#B45309;color:#92400E}
-:root[data-theme="light"] .shot-frame{background:#fff;border-color:#d7dde3}
-:root[data-theme="light"] .shot-cap{color:#55606c}
+.shot-cap b{color:var(--dark-ink)}
 
-/* pain + solution cards */
-.pain-grid,.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pain,.feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
-.pain .ic,.feat .ic{width:54px;height:54px;border-radius:14px;background:var(--chip);display:grid;place-items:center;color:var(--amber-bright);margin-bottom:16px}
-:root[data-theme="light"] .pain .ic,:root[data-theme="light"] .feat .ic{color:#B45309}
-.pain h3,.feat h3{font-size:21px;margin-bottom:8px}
-.pain p,.feat p{color:var(--muted);font-size:15.5px}
-.solution-sec{background:var(--dark);color:var(--dark-ink);border-block:1px solid #262f3a}
-.solution-sec .sec-head p{color:var(--dark-muted)}
-.solution-sec .feat{background:var(--dark2);border-color:#333f4c}
-.solution-sec .feat p{color:var(--dark-muted)}
-.solution-sec .feat .ic{background:#232e39}
-:root[data-theme="light"] .solution-sec{background:#eef2f5;color:#17202a}
-:root[data-theme="light"] .solution-sec .sec-head p{color:#45525f}
-:root[data-theme="light"] .solution-sec .feat{background:#fff;border-color:#d7dde3}
-:root[data-theme="light"] .solution-sec .feat p{color:#45525f}
-:root[data-theme="light"] .solution-sec .feat .ic{background:#eef1f4}
-:root[data-theme="light"] .pain,:root[data-theme="light"] .feat,:root[data-theme="light"] details,:root[data-theme="light"] .gal-item{box-shadow:0 4px 18px rgba(20,26,33,.05)}
+/* pain */
+.pain-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:960px){.pain-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pain-grid{grid-template-columns:1fr}}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 22px}
+.pain .ic{width:46px;height:46px;border-radius:12px;background:var(--chip);display:grid;place-items:center;color:var(--muted);margin-bottom:14px}
+.pain h3{font-size:19px;margin-bottom:6px}
+.pain p{color:var(--muted);font-size:15.5px}
+
+/* lifecycle */
+.lifecycle{background:var(--dark);color:var(--dark-ink)}
+.lifecycle .sec-head p{color:var(--dark-muted)}
+.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:0;position:relative}
+.step{text-align:center;padding:0 6px;position:relative}
+.step .dot{width:52px;height:52px;margin:0 auto 12px;border-radius:50%;background:var(--dark2);
+  border:2.5px solid #46525f;display:grid;place-items:center;font-family:"Changa",sans-serif;font-weight:800;font-size:19px;color:var(--dark-muted);position:relative;z-index:1}
+.step:not(:last-child)::after{content:"";position:absolute;top:26px;inset-inline-start:calc(50% + 30px);width:calc(100% - 60px);height:2.5px;background:#394654}
+.step.done .dot{border-color:var(--green);background:var(--green);color:#fff}
+.step h3{font-size:16.5px}
+.step p{color:var(--dark-muted);font-size:13.5px;margin-top:4px}
+@media(max-width:900px){
+  .steps{grid-template-columns:1fr;gap:6px}
+  .step{display:flex;text-align:start;gap:16px;align-items:flex-start;padding:8px 0}
+  .step .dot{margin:0;flex:none}
+  .step:not(:last-child)::after{top:60px;inset-inline-start:25px;width:2.5px;height:calc(100% - 52px)}
+}
+.verify-note{margin-top:40px;background:var(--dark2);border:1px solid #333f4c;border-radius:16px;padding:22px 26px;
+  display:flex;gap:16px;align-items:flex-start}
+.verify-note .ic{background:var(--green);color:#fff;border-radius:50%;width:46px;height:46px;display:grid;place-items:center;flex:none}
+.verify-note p{color:var(--dark-muted);font-size:16px}
+.verify-note b{color:var(--dark-ink)}
+
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:960px){.feat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.feat-grid{grid-template-columns:1fr}}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.feat .ic{width:54px;height:54px;border-radius:14px;background:var(--chip);display:grid;place-items:center;color:var(--muted);margin-bottom:16px}
+.feat h3{font-size:21px;margin-bottom:8px}
+.feat p{color:var(--muted);font-size:15.5px}
+.feat ul{margin:14px 0 0;padding:0;list-style:none}
+.feat li{font-size:15px;padding:5px 0 5px 0;display:flex;gap:9px;align-items:flex-start}
+.feat li svg{flex:none;margin-top:6px;color:var(--muted)}
 
 /* gallery */
-.gallery-sec{background:var(--bg2);border-block:1px solid var(--line)}
-.demo-note{background:var(--card);border:1.5px dashed var(--line);border-radius:14px;padding:16px 20px;font-size:15.5px;margin-bottom:30px;color:var(--muted)}
-.gal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.gal-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:0;cursor:pointer;text-align:start;font-family:inherit;color:inherit;width:100%}
+.gallery-sec{background:var(--bg2)}
+.demo-note{background:var(--card);border:1.5px dashed var(--line);border-radius:14px;padding:16px 20px;
+  font-size:15.5px;margin-bottom:30px;display:flex;gap:12px;align-items:flex-start}
+.demo-note svg{flex:none;color:var(--muted);margin-top:4px}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:960px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.gal-grid{grid-template-columns:1fr}}
+.gal-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:0;
+  cursor:pointer;text-align:start;font-family:inherit;color:inherit;width:100%}
 .gal-item img{width:100%;aspect-ratio:16/9.4;object-fit:cover;object-position:top}
-.gal-item img.contain{object-fit:contain;object-position:center;background:var(--dark2);aspect-ratio:4/3.4}
-:root[data-theme="light"] .gal-item img.contain{background:#eef1f4}
+.gal-item img.contain{object-fit:contain;object-position:center;background:#eef1f4}
 .gal-item .cap{display:block;padding:14px 18px 16px;line-height:1.6}
-.gal-item .cap b{display:block;font-family:"Changa","Cairo",sans-serif;font-size:18px}
+.gal-item .cap b{display:block;font-size:16.5px}
 .gal-item .cap span{color:var(--muted);font-size:14px}
-.gal-item:hover{border-color:var(--amber)}
+.gal-item .cap .cap-note{display:block;margin-top:6px;font-size:13px}
+.gal-item:hover{border-color:var(--muted)}
 dialog.lightbox{border:none;padding:0;background:transparent;max-width:min(1200px,96vw);width:100%}
 dialog.lightbox::backdrop{background:rgba(8,11,15,.88)}
 .lb-box{background:var(--dark2);border-radius:16px;padding:12px;color:var(--dark-ink)}
-.lb-box img{border-radius:9px;max-width:100%;max-height:82vh;width:auto;margin:0 auto}
+.lb-box img{border-radius:9px;width:100%}
 .lb-cap{display:flex;align-items:center;gap:14px;padding:12px 6px 4px}
-.lb-close{margin-inline-start:auto;background:var(--amber);color:var(--amber-ink);border:none;border-radius:10px;font-family:inherit;font-weight:900;font-size:15px;padding:9px 20px;min-height:44px;cursor:pointer;flex:none}
-:root[data-theme="light"] .lb-box{background:#fff;color:#17202a}
-:root[data-theme="light"] dialog.lightbox::backdrop{background:rgba(23,32,42,.55)}
+.lb-cap p{font-size:15.5px}
+.lb-close{margin-inline-start:auto;background:var(--amber);color:var(--amber-ink);border:none;border-radius:10px;
+  font-family:inherit;font-weight:900;font-size:15px;padding:9px 20px;min-height:44px;cursor:pointer;flex:none}
 
-/* trust */
-.trust-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px}
-.trust-card>p{font-size:17px;color:var(--muted)}
-.trust-card>p b{color:var(--ink)}
-.pilot{margin-top:26px;background:var(--dark2);border:1.5px dashed #46525f;border-radius:18px;padding:26px 24px;color:var(--dark-ink)}
-.pilot .soon{display:inline-block;border:1.5px solid #46525f;color:var(--dark-muted);font-weight:900;font-size:13px;border-radius:999px;padding:2px 14px;margin-bottom:14px}
-.pilot h3{font-size:23px;margin-bottom:8px}
-.pilot p{color:var(--dark-muted);font-size:15.5px}
-.pilot .cta-row{margin-top:20px}
-:root[data-theme="light"] .pilot{background:#fff;border-color:#c3ced8;color:#17202a}
-:root[data-theme="light"] .pilot .soon{border-color:#e3c491;color:#92400E;background:#fff8ec}
-:root[data-theme="light"] .pilot p{color:#45525f}
+/* tables */
+.tbl-wrap{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{padding:15px 18px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--dark);color:var(--dark-ink);font-family:"Changa",sans-serif;font-size:16.5px;font-weight:700}
+tbody tr:last-child td{border-bottom:none}
+td.role{font-weight:900;white-space:nowrap}
+.yes{color:var(--green);font-weight:800}
+.pos{color:var(--ink);font-weight:800}
+@media (prefers-color-scheme:dark){.yes{color:var(--ink);border-bottom:3px solid var(--green)}}
+.no{color:var(--muted)}
+@media(max-width:760px){
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tbody tr{padding:12px 4px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:none}
+  td{border-bottom:none;padding:7px 18px}
+  td::before{content:attr(data-label);display:block;font-size:13px;font-weight:800;color:var(--muted)}
+  td.role{font-size:18px;white-space:normal}
+  td.role::before{display:none}
+}
+
+/* roadmap */
+.roadmap{background:var(--dark);color:var(--dark-ink)}
+.roadmap .sec-head p{color:var(--dark-muted)}
+.road-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:760px){.road-grid{grid-template-columns:1fr}}
+.road{background:var(--dark2);border:1.5px dashed #46525f;border-radius:18px;padding:26px 24px}
+.road .soon{display:inline-block;background:transparent;border:1.5px solid #46525f;color:var(--dark-muted);font-weight:900;font-size:13px;
+  border-radius:999px;padding:2px 14px;margin-bottom:14px}
+.road h3{font-size:21px;margin-bottom:8px}
+.road p{color:var(--dark-muted);font-size:15.5px}
 
 /* faq */
 .faq-list{max-width:820px}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
-summary{cursor:pointer;font-weight:800;font-size:17px;padding:18px 22px;min-height:56px;list-style:none;display:flex;align-items:center;gap:12px}
+summary{cursor:pointer;font-weight:800;font-size:17px;padding:18px 22px;min-height:56px;list-style:none;
+  display:flex;align-items:center;gap:12px}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";margin-inline-start:auto;font-family:"Changa",sans-serif;font-size:26px;color:var(--muted);flex:none;line-height:1}
 details[open] summary::after{content:"–"}
@@ -167,185 +212,826 @@ details .ans{padding:0 22px 20px;color:var(--muted);font-size:16px}
 /* final cta + footer */
 .final{background:radial-gradient(800px 420px at 50% -20%,#2a3542 0,var(--dark) 60%);color:var(--dark-ink);text-align:center}
 .final h2{font-size:clamp(30px,5vw,46px);font-weight:800}
-.final .slogan{color:var(--amber-bright);font-family:"Changa","Cairo",sans-serif;font-weight:700;font-size:clamp(20px,3vw,26px);margin-top:14px}
 .final p{color:var(--dark-muted);font-size:18px;margin:16px auto 0;max-width:640px}
 .final .cta-row{justify-content:center}
 .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;margin-top:38px;font-size:16px}
 .contact-row a{color:var(--dark-ink);text-decoration:none;font-weight:700;display:inline-flex;gap:9px;align-items:center;min-height:44px;padding:6px 4px}
 .contact-row a:hover{color:#fff;text-decoration:underline}
-.contact-row span[dir="ltr"]{white-space:nowrap}
+.contact-row svg{color:var(--dark-muted)}
+.contact-row span[dir="ltr"]{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+footer{background:var(--dark);color:var(--dark-muted);padding:26px 0 calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:14.5px;border-top:1px solid #262f3a}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center;justify-content:space-between}
+
+/* grouped gallery + deployment (2026-12-26 refresh) */
+.gal-group{margin-top:44px}
+.gal-group:first-of-type{margin-top:6px}
+.gal-group>h3{font-size:clamp(21px,3vw,27px);font-weight:700}
+.gal-group>p{color:var(--muted);margin:6px 0 20px;font-size:16px;max-width:760px}
+.deploy-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:760px){.deploy-grid{grid-template-columns:1fr}}
+.deploy{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.deploy .tag{display:inline-block;border:1.5px solid var(--line);color:var(--muted);font-weight:900;font-size:13px;border-radius:999px;padding:2px 14px;margin-bottom:14px}
+.deploy h3{font-size:21px;margin-bottom:8px}
+.deploy p{color:var(--muted);font-size:15.5px}
+
+/* tabbed flagship */
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand b{color:#F59E0B}
+.logo-mark{flex:none;border-radius:11px}
+.tabbar{position:sticky;top:60px;z-index:39;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #262f3a}
+.tabbar-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 20px;max-width:1180px;margin:0 auto}
+.tabbar-in::-webkit-scrollbar{display:none}
+.tabbar [data-tabbtn]{flex:none;background:transparent;border:1.5px solid transparent;color:var(--dark-muted);font-family:inherit;font-weight:800;font-size:15.5px;padding:8px 16px;min-height:44px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.tabbar [data-tabbtn]:hover{color:#fff}
+.tabbar [data-tabbtn][aria-current=true]{background:#D97706;color:#231600}
+.tabbar [data-tabbtn]:focus-visible{outline:3px solid #F59E0B;outline-offset:2px}
+.no-panel:focus{outline:none}
+.no-panel[hidden]{display:none}
+.rep-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:960px){.rep-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.rep-grid{grid-template-columns:1fr}}
+.demo-note{color:var(--muted);font-size:14px;margin-top:16px;text-align:center}
+.gal-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.gal-filters button{background:var(--chip);border:1.5px solid var(--line);color:var(--ink);font-family:inherit;font-weight:800;font-size:14.5px;padding:7px 16px;min-height:42px;border-radius:999px;cursor:pointer}
+.gal-filters button[aria-pressed=true]{background:#D97706;border-color:#D97706;color:#231600}
+.gal-group[hidden]{display:none}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:60;background:#D97706;color:#231600;font-weight:900;padding:10px 18px;border-radius:10px}
+.skip:focus{top:12px}
+.wa-float{display:none}
+@media(max-width:860px){.wa-float{display:inline-flex;position:fixed;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-end:16px;z-index:38;background:#D97706;color:#231600;font-weight:900;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:var(--shadow);min-height:52px;align-items:center}}
+@media print{.tabbar,nav,.wa-float{display:none!important}.no-panel[hidden]{display:block!important}}
+@media(max-width:640px){.nav-cta{display:none!important}}
+@media(max-width:860px){.tabbar{top:60px}.nav-links{display:none!important}.menu-btn{display:none!important}
+.nav-in{gap:8px}.brand{font-size:19px}.logo-mark{width:30px;height:30px}
+.nav-in .lang-btn{padding:6px 10px;font-size:13px}
+body{padding-bottom:84px}}
+:root{--green:#146C2E}
+:root[data-theme="dark"]{--green:#57ab5a;color-scheme:dark}
+.step.done .dot,.verify-note .ic{background:#146C2E!important}
+:root[data-theme="light"]{color-scheme:light}
+:focus-visible{outline:3px solid #B45309;outline-offset:2px}
+:root[data-theme="dark"] :focus-visible{outline-color:#FBBF24}
+
+/* === light theme full audit fix (Ahmed 2026-12-26) === */
+.brand-logo{width:46px;height:46px;object-fit:contain;flex:none}
+.hero-logo{width:min(300px,72vw);height:auto;display:block;margin:0 auto 18px;filter:drop-shadow(0 14px 28px rgba(0,0,0,.35))}
+.hero .hero-grid>div:first-child{text-align:center}
+.hero .sub{margin-inline:auto}
+.hero .cta-row{justify-content:center}
+.foot-logo{width:72px;height:72px;object-fit:contain}
+:root[data-theme="light"] body{background:#f4f6f8}
+:root[data-theme="light"] nav{background:rgba(255,255,255,.94);color:#17202a;border-bottom:1px solid #d7dde3;box-shadow:0 2px 14px rgba(20,26,33,.07)}
+:root[data-theme="light"] .brand{color:#17202a}
+:root[data-theme="light"] .lang-btn{border-color:#b9c4cf;color:#17202a;background:#fff}
+:root[data-theme="light"] .lang-btn:hover{border-color:#B45309;color:#92400E}
+:root[data-theme="light"] .tabbar{background:rgba(255,255,255,.96);border-top:none;border-bottom:1px solid #d7dde3;box-shadow:0 4px 16px rgba(20,26,33,.06)}
+:root[data-theme="light"] .tabbar [data-tabbtn]{color:#45525f}
+:root[data-theme="light"] .tabbar [data-tabbtn]:hover{color:#92400E;background:#fdf3e3}
+:root[data-theme="light"] .tabbar [data-tabbtn][aria-current=true]{background:#D97706;color:#231600}
+:root[data-theme="light"] .hero{background:radial-gradient(900px 480px at 85% -10%,#fdeeda 0,#f7f9fb 58%);color:#17202a}
+:root[data-theme="light"] .hero-badge{border-color:#e3c491;color:#92400E;background:#fff8ec}
+:root[data-theme="light"] .hero-badge i{background:#D97706}
+:root[data-theme="light"] .hero .sub,:root[data-theme="light"] .hero-note{color:#45525f}
+:root[data-theme="light"] .btn-ghost{border-color:#b9c4cf;color:#17202a;background:#fff}
+:root[data-theme="light"] .btn-ghost:hover{border-color:#B45309;color:#92400E}
+:root[data-theme="light"] .shot-frame{background:#fff;border-color:#d7dde3}
+:root[data-theme="light"] .shot-cap{color:#55606c}
+:root[data-theme="light"] .shot-cap b{color:#17202a}
+:root[data-theme="light"] .hazard{background:repeating-linear-gradient(45deg,#D97706 0 16px,#f3d9ae 16px 32px)}
+:root[data-theme="light"] .lifecycle,:root[data-theme="light"] .roadmap{background:#eef2f5;color:#17202a}
+:root[data-theme="light"] .lifecycle .sec-head p,:root[data-theme="light"] .roadmap .sec-head p{color:#45525f}
+:root[data-theme="light"] .step .dot{background:#fff;border-color:#c3ced8;color:#45525f}
+:root[data-theme="light"] .step.done .dot{background:#146C2E;border-color:#146C2E;color:#fff}
+:root[data-theme="light"] .step p{color:#55606c}
+:root[data-theme="light"] .step:not(:last-child)::after{background:#c3ced8}
+:root[data-theme="light"] .verify-note{background:#fff;border-color:#d7dde3}
+:root[data-theme="light"] .verify-note p{color:#45525f}
+:root[data-theme="light"] .verify-note b{color:#17202a}
+:root[data-theme="light"] .road{background:#fff;border-color:#c3ced8}
+:root[data-theme="light"] .road .soon{border-color:#e3c491;color:#92400E;background:#fff8ec}
+:root[data-theme="light"] .road p{color:#55606c}
+:root[data-theme="light"] thead th{background:#e8edf1;color:#17202a}
 :root[data-theme="light"] .final{background:radial-gradient(800px 420px at 50% -20%,#fdeeda 0,#f7f9fb 62%);color:#17202a}
-:root[data-theme="light"] .final .slogan{color:#B45309}
 :root[data-theme="light"] .final p{color:#45525f}
 :root[data-theme="light"] .contact-row a{color:#17202a}
 :root[data-theme="light"] .contact-row a:hover{color:#92400E}
-footer{background:var(--dark);color:var(--dark-muted);padding:26px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:14.5px;border-top:1px solid #262f3a}
-.foot-in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center;justify-content:space-between}
-.foot-logo{width:56px;height:56px;object-fit:contain}
+:root[data-theme="light"] .contact-row svg{color:#B45309}
+:root[data-theme="light"] footer{background:#eef2f5;color:#45525f;border-top:1px solid #d7dde3}
+:root[data-theme="light"] .lb-box{background:#fff;color:#17202a}
+:root[data-theme="light"] dialog.lightbox::backdrop{background:rgba(23,32,42,.55)}
+:root[data-theme="light"] .gal-item img.contain{background:#eef1f4}
+:root[data-theme="light"] .pain,:root[data-theme="light"] .feat,:root[data-theme="light"] .deploy,
+:root[data-theme="light"] details,:root[data-theme="light"] .tbl-wrap,:root[data-theme="light"] .gal-item{box-shadow:0 4px 18px rgba(20,26,33,.05)}
+.rep-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 20px}
 .foot-links a{font-weight:800;text-decoration:underline;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
-:root[data-theme="light"] footer{background:#eef2f5;color:#45525f;border-top:1px solid #d7dde3}
 :root[data-theme="light"] .foot-links a{color:#92400E}
+:root[data-theme="light"] .brand b{color:#B45309}
+.hero h1.slogan{line-height:1.25}
+.hero h1 .hl{color:#f59e0b}
+:root[data-theme="light"] .hero h1 .hl{color:#92400e}
+.hero-kicker{font-size:20px;font-weight:800;color:var(--dark-ink);margin-top:16px}
+:root[data-theme="light"] .hero-kicker{color:#17202a}
+.foot-slogan{font-weight:800}
 
-.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:60;background:#D97706;color:#231600;font-weight:900;padding:10px 18px;border-radius:10px;text-decoration:none}
-.skip:focus{top:12px}
-.wa-float{display:none}
-@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.pain-grid,.feat-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){
-  .nav-cta{display:none}
-  .nav-in{gap:8px}.brand{font-size:19px}.brand-logo{width:34px;height:34px}
-  .lang-btn{padding:6px 10px;font-size:13px}
-  .wa-float{display:inline-flex;position:fixed;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-end:16px;z-index:38;background:#D97706;color:#231600;font-weight:900;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:var(--shadow);min-height:52px;align-items:center}
-  body{padding-bottom:84px}
-}
-@media(max-width:640px){
-  section{padding:48px 0;scroll-margin-top:168px}
-  .hero{padding:44px 0 52px}
-  .tabbar-in{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px 12px}
-  .tabbar a{padding:6px 4px;font-size:14px;min-height:40px}
-  .pain-grid,.feat-grid,.gal-grid{grid-template-columns:1fr}
-  .trust-card{padding:24px 20px}
-}
-@media print{nav,.tabbar,.wa-float{display:none!important}}
-</style></head>
+/* === hero redesign (Ahmed 2026-12-26) === */
+.hero{padding:52px 0 64px}
+.hero-grid{grid-template-columns:1fr 1.22fr;gap:48px}
+.hero .hero-grid>div:first-child{text-align:start}
+.hero-logo{width:84px;height:auto;margin:0 0 16px}
+.hero h1{font-size:clamp(40px,4.6vw,62px)}
+.hero-kicker{font-size:21px;line-height:1.75;margin-top:18px}
+.hero .sub{margin-inline:0;font-size:17.5px;line-height:1.8}
+.hero .cta-row{justify-content:flex-start}
+.hero .shot-frame{position:relative;padding:8px;border:1.5px solid rgba(245,158,11,.55)}
+.hero .demo-chip{position:absolute;top:18px;inset-inline-start:18px;z-index:2;background:#F59E0B;color:#231600;font-weight:900;font-size:13.5px;padding:4px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+:root[data-theme="light"] .hero .shot-frame{border-color:#D97706}
+@media(max-width:960px){.hero{padding:40px 0 52px}.hero-grid{gap:34px}.hero-logo{width:72px}.hero .btn{font-size:15.5px;padding:12px 18px}}
+
+/* === hero round2: full-width screenshot (Ahmed 2026-12-26) === */
+.hero{padding:56px 0 64px}
+.hero-grid{grid-template-columns:1fr;gap:40px;justify-items:center}
+.hero .hero-grid>div:first-child{text-align:center;max-width:860px}
+.hero-logo{margin:0 auto 14px}
+.hero .sub{margin-inline:auto}
+.hero .cta-row{justify-content:center}
+.hero figure{width:100%;max-width:1180px}
+.hero .shot-frame{padding:6px;cursor:zoom-in}
+.hero .shot-frame img{width:100%;height:auto;image-rendering:auto}
+.hero .shot-cap{font-size:14px}
+@media(max-width:960px){.hero{padding:40px 0 48px}.hero-grid{gap:30px}}
+</style>
+<style>
+html,body{overflow-x:clip}
+@media(min-width:961px){.hero .hero-grid{grid-template-columns:1.15fr 1fr}.hero h1{font-size:clamp(36px,3.8vw,50px)}.hero .hero-grid>div:first-child,.hero .hero-grid>div:first-child *{text-align:start;justify-content:flex-start;margin-inline:0}}
+h1,h2{text-wrap:balance}
+[id^=panel-]{scroll-margin-top:125px}
+.result{font-size:clamp(20px,2.6vw,26px);font-weight:800;margin-top:16px;color:#D97706}
+.hero{padding:44px 0 56px}
+.hero .hero-grid{grid-template-columns:1fr 1.15fr;text-align:start}
+.hero .hero-grid>*{min-width:0;max-width:none}
+@media(max-width:960px){.hero .hero-grid{grid-template-columns:1fr}}
+#trust{padding:56px 0}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.box{border:1.5px solid color-mix(in srgb,currentColor 20%,transparent);border-radius:16px;padding:22px}
+@media(max-width:860px){.wa-float{opacity:0;pointer-events:none;transition:opacity .2s}.scrolled .wa-float{opacity:1;pointer-events:auto}}
+</style>
+</head>
 <body>
-<a class="skip" href="#problem" data-ar="تخطَّ إلى المحتوى" data-en="Skip to content">تخطَّ إلى المحتوى</a>
-<nav><div class="wrap nav-in">
-<a class="brand" href="#top"><img class="brand-logo" src="assets/logo.webp" alt="">Con<b>Track</b></a>
-<button class="lang-btn" id="langBtn" type="button">English</button>
-<button class="lang-btn" id="themeBtn" type="button" aria-label="Theme">☀️ فاتح</button>
-<a class="nav-cta" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي" data-en="Book a demo">احجز عرض تجريبي</a>
-</div></nav>
-<div class="tabbar"><nav class="tabbar-in" aria-label="أقسام الصفحة">
-<a href="#problem" data-ar="المشكلة" data-en="Problem">المشكلة</a>
-<a href="#solution" data-ar="الحل" data-en="Solution">الحل</a>
-<a href="#screens" data-ar="الشاشات" data-en="Screens">الشاشات</a>
-<a href="#trust" data-ar="الثقة" data-en="Trust">الثقة</a>
-<a href="#faq" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a>
-<a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
-</nav></div>
-
-<header class="hero" id="top"><div class="wrap hero-grid">
-<div>
-<span class="hero-badge"><i></i><span data-ar="نظام رقابة محطات الخرسانة الجاهزة" data-en="Ready-mix concrete plant control system">نظام رقابة محطات الخرسانة الجاهزة</span></span>
-<h1><span data-ar="اللي بيضيع من عندك…" data-en="Your loss, their gain —">اللي بيضيع من عندك…</span><br><span class="hl" data-ar="بيدخل جيب غيرك" data-en="stop the drain.">بيدخل جيب غيرك</span></h1>
-<p class="lead" data-ar="اعرف فرق الأسمنت والجاز في نفس اليوم" data-en="Know your cement and diesel variance the same day">اعرف فرق الأسمنت والجاز في نفس اليوم</p>
-<p class="sub" data-ar="بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول." data-en="A missing ticket, a changed weight, short diesel — and you are the last to know. ConTrack keeps tickets, materials and diesel recorded and visible as work is entered.">بون ضايع، وزن متغيّر، سولار ناقص — وانت آخر واحد يعرف. ConTrack بيخلي البونات والخامات والسولار متسجلة ومتشافة أول بأول.</p>
-<div class="cta-row">
-<a class="btn btn-wa" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي على واتساب" data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</a>
-<a class="btn btn-ghost" href="#screens" data-ar="شوف الشاشات" data-en="See the screens">شوف الشاشات</a>
-</div>
-</div>
-<figure style="margin:0"><div class="shot-frame"><img width="1440" height="810" src="assets/hero-dashboard.webp" alt="لوحة مالك الشركة متعددة المحطات في ConTrack" fetchpriority="high"></div><figcaption class="shot-cap" data-ar="لقطة من نسخة تجريبية ببيانات للعرض فقط." data-en="Screenshot from a demo with sample data only.">لقطة من نسخة تجريبية ببيانات للعرض فقط.</figcaption></figure>
-</div></header>
-<div class="hazard"></div>
-
-<main>
-<section id="problem"><div class="wrap">
-<div class="sec-head"><h2 data-ar="المشكلة" data-en="The problem">المشكلة</h2></div>
-<div class="pain-grid">
-<div class="pain"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div><h3 data-ar="الورق بيخبي" data-en="Paper hides">الورق بيخبي</h3><p data-ar="بونات ورقية وتلفونات، والفرق بيبان آخر الشهر بعد ما يبقى صعب تعرف راح فين." data-en="Paper tickets and phone calls; variance shows at month-end, too late to trace.">بونات ورقية وتلفونات، والفرق بيبان آخر الشهر بعد ما يبقى صعب تعرف راح فين.</p></div>
-<div class="pain"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div><h3 data-ar="رقم من شخص واحد" data-en="One-person numbers">رقم من شخص واحد</h3><p data-ar="الكمية بتتكتب مرة واحدة ومن شخص واحد، فأي غلطة أو تلاعب بيعدي." data-en="Quantities written once by one person, so errors or manipulation pass.">الكمية بتتكتب مرة واحدة ومن شخص واحد، فأي غلطة أو تلاعب بيعدي.</p></div>
-<div class="pain"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><h3 data-ar="مفيش صورة كاملة" data-en="No full picture">مفيش صورة كاملة</h3><p data-ar="الصوامع والجاز والأسطول والحضور في دفاتر متفرقة، والمالك شايف أجزاء بس." data-en="Silos, diesel, fleet and attendance in scattered notebooks.">الصوامع والجاز والأسطول والحضور في دفاتر متفرقة، والمالك شايف أجزاء بس.</p></div>
+<a class="skip" href="#main" data-en="Skip to content">تخطَّ إلى المحتوى</a>
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#home" data-goto="home" aria-label="ConTrack"><img class="brand-logo" src="img/2df6f976.webp" alt="ConTrack" width="46" height="46" /><span>Con<b>Track</b></span></a>
+    <span style="margin-inline-start:auto"></span>
+    <a class="lang-btn nav-cta" href="https://wa.me/201011541109?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20ConTrack%20%D9%84%D9%85%D8%AD%D8%B7%D8%AA%D9%8A" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center" data-en="Book a demo">احجز عرض تجريبي</a>
+    <button class="lang-btn" id="themeToggle" type="button" aria-pressed="false" aria-label="الوضع الغامق / Dark mode"><span id="themeIcon" aria-hidden="true">🌙</span> <span data-en="Dark">غامق</span></button>
+    <button class="lang-btn" id="langToggle" type="button" aria-label="تبديل اللغة / Switch language">English</button>
+  </div>
+</nav>
+<div class="tabbar"><div class="tabbar-in" aria-label="أقسام الصفحة / Page sections"><button data-tabbtn id="tab-home" aria-controls="panel-home" aria-current="true" data-tab="home"><span data-en="Home">الرئيسية</span></button><button data-tabbtn id="tab-features" aria-controls="panel-features" aria-current="false" data-tab="features"><span data-en="Features">الميزات</span></button><button data-tabbtn id="tab-gallery" aria-controls="panel-gallery" aria-current="false" data-tab="gallery"><span data-en="Screens tour">جولة بالصور</span></button><button data-tabbtn id="tab-roles" aria-controls="panel-roles" aria-current="false" data-tab="roles"><span data-en="Who sees what">مين بيشوف إيه</span></button><button data-tabbtn id="tab-reports" aria-controls="panel-reports" aria-current="false" data-tab="reports"><span data-en="Reports">التقارير</span></button><button data-tabbtn id="tab-faq" aria-controls="panel-faq" aria-current="false" data-tab="faq"><span data-en="FAQ & deployment">الأسئلة والتشغيل</span></button><button data-tabbtn id="tab-contact" aria-controls="panel-contact" aria-current="false" data-tab="contact"><span data-en="Contact">تواصل</span></button></div></div>
+<main id="main">
+<div id="panel-home">
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="slogan"><span data-en="Your loss, their gain —">اللي بيضيع من عندك…</span><br /><span class="hl" data-en="stop the drain.">بيدخل جيب غيرك</span></h1>
+      <p class="result" data-en="See cement and diesel differences the same day.">اعرف فرق الأسمنت والجاز في نفس اليوم</p>
+      <p class="hero-kicker" data-en="Every delivery ticket, every ton, every litre of diesel — recorded and visible in real time.">كل بون وكل طن وكل لتر سولار… متسجّل ومتشاف لحظة بلحظة</p>
+      <p class="sub" data-en="An Arabic-first system for ready-mix concrete plants in Egypt: pour bons, material supply, fuel control, fleet and reports.">نظام عربي أولاً لمحطات الخرسانة الجاهزة في مصر: بونات الصب، توريد الخامات، رقابة الوقود، الأسطول والتقارير.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/201011541109?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20ConTrack%20%D9%84%D9%85%D8%AD%D8%B7%D8%AA%D9%8A" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+          <span data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</span>
+          <span class="num">01011541109</span>
+        </a>
+        <a class="btn btn-ghost" href="#gallery" data-goto="gallery" data-en="See the screens">شوف الشاشات</a>
+      </div>
+      <p class="hero-note" data-en="Cloud-first by default, with a local option inside your company if you prefer your data to stay on your own server.">التشغيل سحابي أولاً بشكل افتراضي، مع خيار تشغيل محلي داخل شركتك لو تفضّل بياناتك على سيرفرك.</p>
+    </div>
+    <figure style="margin:0">
+      <div class="shot-frame"><img src="img/62897765.webp" alt="تقارير ConTrack — مؤشرات الإنتاج والاستهلاك ومنحنى ذروة التشغيل" data-ar-alt="تقارير ConTrack — مؤشرات الإنتاج والاستهلاك ومنحنى ذروة التشغيل" data-en-alt="ConTrack reports — production and consumption KPIs with the peak-hours chart" width="1787" height="779" /></div>
+      <figcaption class="shot-cap"><b data-en="Demo data">بيانات تجريبية</b> <span data-en="— ConTrack reports from a test company, shown to illustrate the interface only.">— تقارير ConTrack من شركة اختبار، لتوضيح الواجهة فقط.</span></figcaption>
+    </figure>
+  </div>
+</header>
+<div class="hazard" aria-hidden="true"></div>
+<section id="pain">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="Paper and phone calls cost the plant more than it thinks">الورق والمكالمات بيكلّفوا المحطة أكتر ما هي فاكرة</h2>
+      <p data-en="When the bon is on paper and the answer is on the phone, nobody actually knows what happened today until the day is over.">لما البون على ورقة والإجابة في مكالمة، محدش بيعرف اللي حصل النهاردة فعلاً غير لما اليوم يخلص.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
+        <h3 data-en="A bon gets lost or arrives late">بون ضاع أو اتأخر</h3>
+        <p data-en="A paper bon that never comes back from the site means a load nobody can account for — poured, returned, or still on the road?">بون ورقي مرجعش من الموقع يعني نقلة محدش عارف حسابها — اتصبّت، رجعت، ولا لسه في الطريق؟</p>
+      </div>
+      <div class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3 data-en="Nobody knows the real silo balance">محدش عارف رصيد الصوامع الحقيقي</h3>
+        <p data-en="Cement in, cement out, and the balance in between lives in someone's notebook — discovered only when a silo runs empty mid-pour.">أسمنت داخل وأسمنت خارج، والرصيد اللي في النص عايش في كراسة حد — وبيتكتشف بس لما صومعة تفضى في نص الصب.</p>
+      </div>
+      <div class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h12M4 9h10M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.8a2 2 0 0 0-.6-1.4L18 5"/></svg></div>
+        <h3 data-en="Diesel drops and nobody knows where it went">الجاز بيقل ومش عارف راح فين</h3>
+        <p data-en="Fuel received, fuel dispensed, and a gap between them that only shows up at the end of the month — if it shows up at all.">جاز استُلم وجاز اتصرف، وفرق بينهم بيبان آخر الشهر بس — ده لو بان أصلاً.</p>
+      </div>
+      <div class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2Z"/></svg></div>
+        <h3 data-en="The owner asks about everything by phone">صاحب المحطة بيسأل عن كل حاجة بالتليفون</h3>
+        <p data-en="How many metres today? Which stage is the load at? Every answer depends on who picks up — and no two answers match.">كام متر النهاردة؟ النقلة وصلت لأي مرحلة؟ كل إجابة معتمدة على مين رد — ومفيش إجابتين زي بعض.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="lifecycle" id="lifecycle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="Every bon has a life — and every step is recorded">كل بون له دورة حياة — وكل خطوة متسجلة</h2>
+      <p data-en="From the moment a load leaves the plant until the mixer returns, the bon moves through seven recorded steps with their times.">من لحظة ما النقلة تطلع من المحطة لحد ما الخلاطة ترجع، البون بيعدّي على سبع خطوات متسجلة بأوقاتها.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="dot">1</div><div><h3 data-en="At the plant">بالمحطة</h3><p data-en="Bon issued for a client, mix and site">البون اتصدر لعميل وخلطة وموقع</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3 data-en="On the road">في الطريق</h3><p data-en="Mixer left the plant">الخلاطة طلعت من المحطة</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3 data-en="At the site">بالموقع</h3><p data-en="Arrived at the pour site">وصلت موقع الصب</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3 data-en="Pouring">جاري الصب</h3><p data-en="Pouring has started">الصب بدأ</p></div></div>
+      <div class="step"><div class="dot">5</div><div><h3 data-en="Pour complete">اكتمل الصب</h3><p data-en="Load fully poured">النقلة اتصبّت بالكامل</p></div></div>
+      <div class="step"><div class="dot">6</div><div><h3 data-en="Returning">راجع للمحطة</h3><p data-en="Mixer on its way back">الخلاطة راجعة</p></div></div>
+      <div class="step done"><div class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><div><h3 data-en="Returned">تمت العودة</h3><p data-en="Trip closed and confirmed">الرحلة اتقفلت واتأكدت</p></div></div>
+    </div>
+    <div class="verify-note">
+      <span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+      <p><b data-en="Dual verification where it counts.">تحقق ثنائي بالإدخال المستقل.</b>
+      <span data-en="The quantity is written twice, by two people, each without seeing the other entry. If the two numbers do not match, the system alerts the plant manager and the owner. Entries by the plant manager or company owner are approved directly and recorded under their name."> الكمية بتتكتب مرتين، من شخصين، وكل واحد فيهم مش شايف كتابة التاني. لو الرقمين ما تطابقوش، النظام ينبّه مدير المحطة والمالك. وإدخالات مدير المحطة ومالك الشركة بتُعتمد مباشرة ومسجلة باسم صاحبها.</span></p>
+    </div>
+  </div>
+</section>
+<section id="compare" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="Paper and phone vs. ConTrack">الورق والتليفون مقابل ConTrack</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr>
+          <th data-en="The question">السؤال</th>
+          <th data-en="Paper &amp; phone">الورق والتليفون</th>
+          <th>ConTrack</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td class="role" data-en="Where is this load now?">النقلة دي فين دلوقتي؟</td>
+            <td data-label="الورق والتليفون" data-en="Call the driver or the site and hope someone answers">اتصل بالسائق أو الموقع واستنى حد يرد</td>
+            <td data-label="ConTrack"><span class="pos" data-en="The bon shows its current step and time">البون مبيّن خطوته الحالية ووقتها</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="What is the cement balance?">رصيد الأسمنت كام؟</td>
+            <td data-label="الورق والتليفون" data-en="A notebook total, updated when someone remembers">إجمالي في كراسة، بيتحدّث لما حد يفتكر</td>
+            <td data-label="ConTrack"><span class="pos" data-en="Live silo balance after every verified supply and pour">رصيد صومعة حي بعد كل توريد وصبة متحقق منها</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="How much diesel came in and went out?">الجاز اللي دخل وخرج قد إيه؟</td>
+            <td data-label="الورق والتليفون" data-en="Receipts in a drawer, reconciled at month-end">إيصالات في درج، بتتطابق آخر الشهر</td>
+            <td data-label="ConTrack"><span class="pos" data-en="Weighed, density-checked, verified, then in the tank balance">بيتوزن وبيتفحص كثافته وبيتحقق منه، وبعدين يدخل رصيد التانك</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Who entered this — and who checked it?">مين دخّل ده — ومين راجعه؟</td>
+            <td data-label="الورق والتليفون" data-en="A signature nobody can read, if there is one">إمضاء محدش عارف يقراه، ده لو موجود</td>
+            <td data-label="ConTrack"><span class="pos" data-en="Creator and verifier recorded on every record">المنشئ والمتحقق متسجلين على كل سجل</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="How much did we pour today?">صبّينا قد إيه النهاردة؟</td>
+            <td data-label="الورق والتليفون" data-en="Count the bons that came back and guess the rest">عدّ البونات اللي رجعت وخمّن الباقي</td>
+            <td data-label="ConTrack"><span class="pos" data-en="Today's verified total, by client, mix and hour">إجمالي النهاردة المتحقق منه، بالعميل والخلطة والساعة</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0"><div class="wrap"><div class="rep-grid" style="grid-template-columns:repeat(3,1fr)">
+<a class="feat" href="#features" data-goto="features" style="text-decoration:none"><h3 data-en="Features">الميزات</h3><p data-en="Six connected parts of the plant day: bons, materials, fuel, fleet, recipes, reports.">ست أجزاء متصلة من يوم المحطة: البونات، الخامات، الوقود، الأسطول، الخلطات، التقارير.</p></a>
+<a class="feat" href="#gallery" data-goto="gallery" style="text-decoration:none"><h3 data-en="Screens tour">جولة بالصور</h3><p data-en="25 real screens from the system, grouped and filterable.">25 شاشة حقيقية من النظام، متقسمة وقابلة للفلترة.</p></a>
+<a class="feat" href="#roles" data-goto="roles" style="text-decoration:none"><h3 data-en="Who sees what">مين بيشوف إيه</h3><p data-en="Every role sees its work — and approves only what it should.">كل دور بيشوف شغله — وبيعتمد بس اللي المفروض يعتمده.</p></a>
 </div></div></section>
-
-<section id="solution" class="solution-sec"><div class="wrap">
-<div class="sec-head"><h2 data-ar="الحل" data-en="The solution">الحل</h2></div>
-<div class="feat-grid">
-<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3 data-ar="تحقق ثنائي" data-en="Dual verification">تحقق ثنائي</h3><p data-ar="الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد." data-en="Key quantities are entered independently by two people; mismatches surface to management before approval.">الكميات الأساسية بتتدخل من شخصين مستقلين، وأي اختلاف بيبان للإدارة قبل الاعتماد.</p></div>
-<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3 data-ar="أرصدة محسوبة" data-en="Calculated balances">أرصدة محسوبة</h3><p data-ar="رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت." data-en="Each material balance calculated from supply and consumption, with variance vs last count on the card.">رصيد كل خامة محسوب من التوريد والاستهلاك، وفرقه عن آخر جرد ظاهر على الكارت.</p></div>
-<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M15 9h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V9l-3-3M7 7h6v4H7z"/></svg></div><h3 data-ar="رقابة وقود وأسطول" data-en="Fuel and fleet control">رقابة وقود وأسطول</h3><p data-ar="رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم." data-en="Diesel receipt control by weight and density, plus fleet and attendance tracking.">رقابة استلام السولار بالوزن والكثافة، ومتابعة الأسطول وحضور الطاقم.</p></div>
-</div></div></section>
-
-<section id="screens" class="gallery-sec"><div class="wrap">
-<div class="sec-head"><h2 data-ar="الشاشات" data-en="Screens">الشاشات</h2></div>
-<p class="demo-note" data-ar="لقطات من نسخة تجريبية ببيانات للعرض فقط — ليست عملاء أو شركاء أو نتائج تشغيل فعلية. اضغط أي شاشة لتكبيرها." data-en="Screenshots from a demo with sample data only — not real customers, partners or operating results. Click any screen to enlarge.">لقطات من نسخة تجريبية ببيانات للعرض فقط — ليست عملاء أو شركاء أو نتائج تشغيل فعلية. اضغط أي شاشة لتكبيرها.</p>
-<div class="gal-grid" id="shots"></div>
-</div></section>
-
-<section id="trust"><div class="wrap">
-<div class="sec-head"><h2 data-ar="مين ورا ConTrack" data-en="Who is behind ConTrack">مين ورا ConTrack</h2></div>
-<div class="trust-card">
-<p data-ar="أنا م. أحمد ياسر عزت، مهندس مدني اشتغلت في المواقع والخوازيق ومحطات الخلط، وعارف مشاكل المحطة من جواها مش من المكتب. بعدها تخصصت في نظم المعلومات الجغرافية وتطوير البرمجيات، وبنيت ConTrack عشان يحل المشاكل اللي شفتها بنفسي: البون اللي بيضيع، والفرق اللي بيبان متأخر، والرقم اللي بيعدي من شخص واحد." data-en="I am Eng. Ahmed Yasser Ezzat, a civil engineer who worked on sites, piling and batching plants, and knows plant problems from inside — not from an office. I later specialised in GIS and software development, and built ConTrack for the problems I saw myself.">أنا م. أحمد ياسر عزت، مهندس مدني اشتغلت في المواقع والخوازيق ومحطات الخلط، وعارف مشاكل المحطة من جواها مش من المكتب. بعدها تخصصت في نظم المعلومات الجغرافية وتطوير البرمجيات، وبنيت ConTrack عشان يحل المشاكل اللي شفتها بنفسي: البون اللي بيضيع، والفرق اللي بيبان متأخر، والرقم اللي بيعدي من شخص واحد.</p>
-<div class="pilot">
-<span class="soon" data-ar="ابدأ صغير" data-en="Start small">ابدأ صغير</span>
-<h3 data-ar="تجربة على محطة واحدة" data-en="Trial on one plant">تجربة على محطة واحدة</h3>
-<p data-ar="ابدأ بمحطة واحدة: إعداد معايا، وتدريب ودعم أول أسبوع، وشوفه شغال على بياناتك قبل ما توسع لباقي المحطات. مدة التجربة وسعرها بنتفق عليهم قبل البدء." data-en="Start with one plant: setup with me, training and first-week support, see it on your data before expanding. Trial duration and price agreed before starting.">ابدأ بمحطة واحدة: إعداد معايا، وتدريب ودعم أول أسبوع، وشوفه شغال على بياناتك قبل ما توسع لباقي المحطات. مدة التجربة وسعرها بنتفق عليهم قبل البدء.</p>
-<div class="cta-row"><a class="btn btn-wa" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="كلمني واتساب 01011541109" data-en="WhatsApp me 01011541109">كلمني واتساب 01011541109</a></div>
 </div>
-</div></div></section>
-
-<section id="faq"><div class="wrap">
-<div class="sec-head"><h2 data-ar="أسئلة الشراء" data-en="Buying questions">أسئلة الشراء</h2></div>
-<div class="faq-list">
-<details><summary data-ar="السعر كام؟" data-en="What does it cost?">السعر كام؟</summary><p class="ans" data-ar="اشتراك سنوي حسب عدد المحطات وعدد المستخدمين، والسعر النهائي بعد معاينة محطتك وفهم حجم التشغيل. مفيش سعر موحد معلن لأن كل شركة حجمها مختلف." data-en="Annual subscription based on number of plants and users; final price after seeing your plant and operation size.">اشتراك سنوي حسب عدد المحطات وعدد المستخدمين، والسعر النهائي بعد معاينة محطتك وفهم حجم التشغيل. مفيش سعر موحد معلن لأن كل شركة حجمها مختلف.</p></details>
-<details><summary data-ar="لو النت قطع؟" data-en="What if the internet cuts?">لو النت قطع؟</summary><p class="ans" data-ar="التشغيل الافتراضي سحابي وبيحتاج نت. لو محطتك النت فيها ضعيف أو عايز البيانات عندك، فيه خيار تشغيل محلي على سيرفر الشركة. النظام مش بيشتغل أوفلاين من غير سيرفر، وده بنحدده معاك قبل الإعداد حسب ظروف محطتك." data-en="Default is cloud and needs internet. If connectivity is weak or you want data on-site, there is a local on-premise server option. It does not run offline without a server; we decide this with you before setup.">التشغيل الافتراضي سحابي وبيحتاج نت. لو محطتك النت فيها ضعيف أو عايز البيانات عندك، فيه خيار تشغيل محلي على سيرفر الشركة. النظام مش بيشتغل أوفلاين من غير سيرفر، وده بنحدده معاك قبل الإعداد حسب ظروف محطتك.</p></details>
-<details><summary data-ar="البيانات ملك مين؟" data-en="Who owns the data?">البيانات ملك مين؟</summary><p class="ans" data-ar="بيانات شركتك ملكك. كل شركة بياناتها معزولة عن غيرها، وصلاحيات كل دور محددة، وتقاريرك تقدر تصدرها إكسل. بنتفق من الأول على النسخ الاحتياطي وطريقة تسليم البيانات لو وقفت الاشتراك." data-en="Your company data is yours. Each company is isolated, role permissions are defined, reports export to Excel. Backup and data handover terms agreed upfront.">بيانات شركتك ملكك. كل شركة بياناتها معزولة عن غيرها، وصلاحيات كل دور محددة، وتقاريرك تقدر تصدرها إكسل. بنتفق من الأول على النسخ الاحتياطي وطريقة تسليم البيانات لو وقفت الاشتراك.</p></details>
-<details><summary data-ar="التدريب بياخد قد إيه؟" data-en="How long is training?">التدريب بياخد قد إيه؟</summary><p class="ans" data-ar="التدريب جزء من الإعداد: بنجهز المحطة والمستخدمين والأدوار معاك، وبندرب كل دور على شاشته، والدعم شغال أول أسبوع تشغيل. المدة الدقيقة حسب عدد المستخدمين والمحطات، وبنتفق عليها قبل البدء." data-en="Training is part of setup: plant, users and roles configured with you, each role trained on its screens, support through the first operating week. Exact duration depends on users and plants, agreed before starting.">التدريب جزء من الإعداد: بنجهز المحطة والمستخدمين والأدوار معاك، وبندرب كل دور على شاشته، والدعم شغال أول أسبوع تشغيل. المدة الدقيقة حسب عدد المستخدمين والمحطات، وبنتفق عليها قبل البدء.</p></details>
-</div></div></section>
-
-<section id="contact" class="final"><div class="wrap">
-<h2 data-ar="التواصل" data-en="Contact">التواصل</h2>
-<p class="slogan" data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</p>
-<p><strong>م. أحمد ياسر عزت</strong></p>
-<div class="cta-row"><a class="btn btn-wa" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="احجز عرض تجريبي على واتساب" data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</a></div>
-<div class="contact-row">
-<a data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener">WhatsApp: <span dir="ltr">01011541109</span></a>
-<a href="tel:+201011541109"><span data-ar="اتصال:" data-en="Call:">اتصال:</span> <span dir="ltr">01011541109</span></a>
-<a href="mailto:ahmedy1902@gmail.com">ahmedy1902@gmail.com</a>
-<a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener">LinkedIn: ahmed-y-ezzat</a>
-<a href="https://ahmedy1902.github.io/Con-Track/">ahmedy1902.github.io/Con-Track</a>
+<div id="panel-features">
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="What ConTrack runs in the plant">إيه اللي ConTrack بيديره في المحطة</h2>
+      <p data-en="Six connected parts of the plant's day, in one Arabic-first system — no separate notebooks for each department.">ست أجزاء متصلة من يوم المحطة، في نظام واحد عربي أولاً — من غير كراسة منفصلة لكل قسم.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="ic"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <h3 data-en="Pour bons &amp; trips">بونات الصب والرحلات</h3>
+        <p data-en="Issue a bon for a client, mix, site, mixer and driver — then follow it through its seven steps until the trip closes.">اصدر بون لعميل وخلطة وموقع وخلاطة وسائق — وتابعه في خطواته السبع لحد ما الرحلة تتقفل.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Cumulative supplied quantity per order, on the bon itself">الكمية المورّدة تراكمياً لكل طلبية، على البون نفسه</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Searchable register by client, mix, truck, driver and date">سجل قابل للبحث بالعميل والخلطة والعربية والسائق والتاريخ</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Returned concrete recorded, not lost in the day">الخرسانة المرتجعة متسجلة، مش ضايعة في اليوم</span></li>
+        </ul>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></div>
+        <h3 data-en="Material supply &amp; silo balances">توريد الخامات وأرصدة الصوامع</h3>
+        <p data-en="Every material delivery is a bon with weighbridge weights and seal numbers; approved supply raises the balance, and every pour deducts its mix quantities automatically.">كل توريد خامة بون بأوزان الميزان وأرقام البرشام؛ التوريد المعتمد بيرفع الرصيد، وكل صبة بتخصم كميات خلطتها التصميمية آلياً.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Calculated balance updated after every approved supply and pour, with last-count variance on the material card">رصيد محسوب محدّث بعد كل توريد وصبة معتمدة، وفرق آخر جرد ظاهر على بطاقة الخامة</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Opening balances and physical stock counts">أرصدة افتتاحية وجرد فعلي للمخزون</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Cement differences flagged to the manager and owner">فروق الأسمنت بتتنبّه للمدير والمالك</span></li>
+        </ul>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h12M4 9h10M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.8a2 2 0 0 0-.6-1.4L18 5"/></svg></div>
+        <h3 data-en="Fuel &amp; diesel control">رقابة الوقود والديزل</h3>
+        <p data-en="Diesel deliveries are weighed twice — full on arrival, empty after unloading, like cement — with a density check against adulteration, then verified by a second person before entering the tank balance.">توريدات الجاز بتتوزن مرتين — مليانة عند الوصول وفاضية بعد التفريغ، زي الأسمنت — مع فحص كثافة ضد الغش، وبعدين تحقق من شخص تاني قبل ما تدخل رصيد التانك.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Two-step weighing: arrival-full + empty-after-unloading">وزن على خطوتين: وصول مليانة + فاضي بعد التفريغ</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Density check on every delivery">فحص كثافة على كل توريدة</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Dispensing tied to pump-meter readings and each vehicle">الصرف مربوط بقراءات عداد الطرمبة وبكل معدة</span></li>
+        </ul>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h13v9H1zM14 11h4l3 3v3h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg></div>
+        <h3 data-en="Fleet, drivers &amp; attendance">الأسطول والسائقين والحضور</h3>
+        <p data-en="Mixers and equipment with their capacity, plate and assigned driver — and daily attendance, because a bon needs a driver who actually showed up.">الخلاطات والمعدات بسعتها ولوحتها وسائقها المخصص — وحضور يومي، لأن البون محتاج سائق حضر فعلاً.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Ready / not-ready status per vehicle">حالة جاهزة / غير جاهزة لكل معدة</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Attendance by role: drivers, operators, lab, storekeepers">حضور حسب الدور: سائقين، مشغّلين، معمل، أمناء مخازن</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Driver defect notes at checkout, seen by manager and owner">ملاحظات أعطال السائق عند التسليم، بيشوفها المدير والمالك</span></li>
+        </ul>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+        <h3 data-en="Mix designs, clients &amp; sites">تصميمات الخلطات والعملاء والمواقع</h3>
+        <p data-en="Approved mix designs with their components, and clients with their pour sites — plus a geofence radius setting for each plant in company settings.">خلطات تصميمية معتمدة بمكوناتها، وعملاء بمواقع صبهم — وضبط النطاق الجغرافي (Geofence) لكل محطة من إعدادات الشركة.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Mix components drive automatic stock deduction">مكونات الخلطة هي اللي بتحرك خصم المخزون آلياً</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Client and site records ready on every bon">بيانات العميل والموقع جاهزة على كل بون</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Multi-plant: one company, several plants, separate data">متعدد المحطات: شركة واحدة ومحطات متعددة وبيانات منفصلة</span></li>
+        </ul>
+      </div>
+      <div class="feat">
+        <div class="ic"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M8 17V9M13 17V5M18 17v-7"/></svg></div>
+        <h3 data-en="Reports &amp; verification">التقارير والتحقق الثنائي</h3>
+        <p data-en="Production, consumption, fleet and driver reports for the owner and manager — built only from verified records.">تقارير إنتاج واستهلاك وأسطول وسائقين للمالك والمدير — مبنية على السجلات المتحقق منها بس.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Hourly pour curve and daily summaries">منحنى الصب بالساعة وملخصات يومية</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Export to Excel and printable management reports">تصدير Excel وتقارير إدارة للطباعة</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Pending verifications visible until someone approves them">التحققات المعلقة ظاهرة لحد ما حد يعتمدها</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 </div>
-</div></section>
+<div id="panel-gallery">
+<section class="gallery-sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="The actual screens">الشاشات الفعلية</h2>
+      <p data-en="Real screens from the system, grouped by area of the plant. Tap any screen to enlarge it.">شاشات حقيقية من النظام، مجمّعة حسب منطقة الشغل في المحطة. دوس على أي شاشة لتكبيرها.</p>
+    </div>
+    <div class="demo-note">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.5"/></svg>
+      <p><b data-en="Demo data:">بيانات تجريبية:</b> <span data-en="these screens come from a test company used to build and check the system. The numbers and names in them illustrate the interface only — they are not a real customer's results.">الشاشات دي من شركة اختبار بنبني وبنراجع عليها النظام. الأرقام والأسماء الظاهرة فيها لتوضيح الواجهة فقط — مش نتائج عميل حقيقي.</span></p>
+    </div>
+    <div id="galGrid">
+    <div class="gal-group" data-group="dashboard">
+      <h3 data-en="Dashboard &amp; multi-plant">لوحة المتابعة والمحطات المتعددة</h3>
+      <p data-en="The company owner&#x27;s view across his plants, plus silo and material balances in the open plant.">نظرة مالك الشركة على محطاته، وأرصدة الصوامع والخامات في المحطة المفتوحة.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/e55f4a7c.webp" alt="لوحة متابعة متعددة المحطات" data-ar-alt="لوحة متابعة متعددة المحطات" data-en-alt="Multi-plant dashboard" loading="lazy" /><span class="cap"><b data-en="Multi-plant dashboard">لوحة متابعة متعددة المحطات</b><span data-en="The company&#x27;s plants and today&#x27;s indicators at a glance">محطات الشركة ومؤشرات اليوم في نظرة واحدة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/ccf6a7b6.webp" alt="أرصدة الصوامع وتنبيهاتها" data-ar-alt="أرصدة الصوامع وتنبيهاتها" data-en-alt="Silo balances &amp; alerts" loading="lazy" /><span class="cap"><b data-en="Silo balances &amp; alerts">أرصدة الصوامع وتنبيهاتها</b><span data-en="Silo balances and last-count variance, with alerts to management">أرصدة الصوامع وفرق آخر جرد، والتنبيهات تصل للإدارة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="trips">
+      <h3 data-en="Trips, bons &amp; operations">الرحلات والبونات والتشغيل</h3>
+      <p data-en="From issuing and printing the bon to tracking trip stages and their event log.">من إصدار البون وطباعته لحد تتبع مراحل الرحلة وسجل أحداثها.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/5dff81f2.webp" alt="مؤشرات نقلات اليوم" data-ar-alt="مؤشرات نقلات اليوم" data-en-alt="Today&#x27;s trips indicators" loading="lazy" /><span class="cap"><b data-en="Today&#x27;s trips indicators">مؤشرات نقلات اليوم</b><span data-en="Today&#x27;s trips, those on the road and supplied volume">نقلات اليوم والجارية في الطريق والتكعيب المورّد</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/679f2a8e.webp" alt="جدول الرحلات وخطوط المراحل" data-ar-alt="جدول الرحلات وخطوط المراحل" data-en-alt="Trips table &amp; stage timelines" loading="lazy" /><span class="cap"><b data-en="Trips table &amp; stage timelines">جدول الرحلات وخطوط المراحل</b><span data-en="Every trip with its stages and times in one table">كل رحلة بمراحلها وأوقاتها في جدول واحد</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/2cefd164.webp" alt="نموذج بون توريد جاهز للطباعة" data-ar-alt="نموذج بون توريد جاهز للطباعة" data-en-alt="Printable delivery bon template" loading="lazy" /><span class="cap"><b data-en="Printable delivery bon template">نموذج بون توريد جاهز للطباعة</b><span data-en="A printable bon template from the system — the wording inside the template is an example from a demo company&#x27;s settings, not a government approval or conformity certificate">نموذج بون من النظام للطباعة — الصياغات داخل النموذج مثال من إعدادات شركة تجريبية وليست اعتماداً حكومياً/شهادة مطابقة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img class="contain" src="img/96de1766.webp" alt="شريط مكونات الخلطة المحسوب" data-ar-alt="شريط مكونات الخلطة المحسوب" data-en-alt="Calculated mix-components strip" loading="lazy" /><span class="cap"><b data-en="Calculated mix-components strip">شريط مكونات الخلطة المحسوب</b><span data-en="Components calculated from the approved design — not a live scale reading">مكونات محسوبة من التصميم المعتمد — ليست قراءة ميزان حية</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img class="contain" src="img/30ff0367.webp" alt="سجل تدقيق أحداث النقلة" data-ar-alt="سجل تدقيق أحداث النقلة" data-en-alt="Trip events audit log" loading="lazy" /><span class="cap"><b data-en="Trip events audit log">سجل تدقيق أحداث النقلة</b><span data-en="Who recorded what, and when, at each trip stage">من سجّل ماذا ومتى في كل مرحلة من النقلة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img class="contain" src="img/b92b6f55.webp" alt="اعتماد مرحلة الخروج" data-ar-alt="اعتماد مرحلة الخروج" data-en-alt="Gate-exit stage approval" loading="lazy" /><span class="cap"><b data-en="Gate-exit stage approval">اعتماد مرحلة الخروج</b><span data-en="An independent supervisor quantity at truck exit for matching">كمية مستقلة من المشرف عند خروج الشاحنة للمطابقة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="verify">
+      <h3 data-en="Dual verification">التحقق الثنائي</h3>
+      <p data-en="Entries that affect balances are verified by a second person before approval.">الإدخالات اللي بتأثر على الأرصدة بيتحقق منها شخص تاني قبل اعتمادها.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/5831d33a.webp" alt="مركز التحقق الثنائي" data-ar-alt="مركز التحقق الثنائي" data-en-alt="Dual verification centre" loading="lazy" /><span class="cap"><b data-en="Dual verification centre">مركز التحقق الثنائي</b><span data-en="Records awaiting a second user&#x27;s verification before approval">سجلات بانتظار تحقق مستخدم ثانٍ قبل الاعتماد</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="supply">
+      <h3 data-en="Material supply, silos &amp; stock">توريد الخامات والصوامع والمخزون</h3>
+      <p data-en="Supply bons, silo cards, stock counts and opening balances.">بونات التوريد وبطاقات الصوامع والجرد والأرصدة الافتتاحية.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/280ec044.webp" alt="بونات التوريد وبطاقات الصوامع" data-ar-alt="بونات التوريد وبطاقات الصوامع" data-en-alt="Supply bons &amp; silo cards" loading="lazy" /><span class="cap"><b data-en="Supply bons &amp; silo cards">بونات التوريد وبطاقات الصوامع</b><span data-en="Every material delivery tied to its silo and balance">كل توريد خامة مربوط بصومعته ورصيدها</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="fuel">
+      <h3 data-en="Fuel &amp; oils">الوقود والزيوت</h3>
+      <p data-en="Diesel delivery and dispensing control, oil changes and pump calibration.">رقابة توريد وصرف الجاز، وتغييرات الزيت ومعايرة الطرمبات.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/a3ea2fe0.webp" alt="استلام الجاز بمطابقة الوزن والكثافة" data-ar-alt="استلام الجاز بمطابقة الوزن والكثافة" data-en-alt="Diesel receipt: weight &amp; density matching" loading="lazy" /><span class="cap"><b data-en="Diesel receipt: weight &amp; density matching">استلام الجاز بمطابقة الوزن والكثافة</b><span data-en="Incoming diesel log with dual weighbridge and density matching">سجل استلام الجاز الوارد بالمطابقة الثنائية للميزان والكثافة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/59d0ecba.webp" alt="مواعيد غيار الزيت والفلتر" data-ar-alt="مواعيد غيار الزيت والفلتر" data-en-alt="Oil &amp; filter change schedules" loading="lazy" /><span class="cap"><b data-en="Oil &amp; filter change schedules">مواعيد غيار الزيت والفلتر</b><span data-en="Oil and filter change due dates per vehicle, by hours or kilometres">مواعيد غيار الزيت والفلتر لكل معدة بالساعات أو الكيلومترات</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="fleet">
+      <h3 data-en="Fleet &amp; equipment">الأسطول والمعدات</h3>
+      <p data-en="Mixers and equipment, their status and readiness.">الخلاطات والمعدات وحالتها وجاهزيتها للتشغيل.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/e16e023b.webp" alt="مركز الأسطول والمعدات" data-ar-alt="مركز الأسطول والمعدات" data-en-alt="Fleet &amp; equipment centre" loading="lazy" /><span class="cap"><b data-en="Fleet &amp; equipment centre">مركز الأسطول والمعدات</b><span data-en="Every vehicle with capacity, plate and readiness status">كل معدة بسعتها ولوحتها وحالة جاهزيتها</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="recipes">
+      <h3 data-en="Mix recipes">تصميمات الخلطات</h3>
+      <p data-en="Approved mix designs with their components per cubic metre.">تصميمات خلطات معتمدة بمكوناتها لكل متر مكعب.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/955ffae4.webp" alt="تصميمات الخلطات الهندسية" data-ar-alt="تصميمات الخلطات الهندسية" data-en-alt="Engineering mix recipes" loading="lazy" /><span class="cap"><b data-en="Engineering mix recipes">تصميمات الخلطات الهندسية</b><span data-en="Each mix&#x27;s components drive stock deduction">مكونات كل خلطة هي أساس خصم المخزون</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="staff">
+      <h3 data-en="Staff &amp; notes">الموظفون والملاحظات</h3>
+      <p data-en="Attendance, defect reports, the employee file and the notes hub.">الحضور وبلاغات الأعطال وملف الموظف ومركز الملاحظات.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img class="contain" src="img/67fd21d0.webp" alt="الحضور اليومي وبلاغات الأعطال" data-ar-alt="الحضور اليومي وبلاغات الأعطال" data-en-alt="Daily attendance &amp; defect reports" loading="lazy" /><span class="cap"><b data-en="Daily attendance &amp; defect reports">الحضور اليومي وبلاغات الأعطال</b><span data-en="Staff and driver attendance, with defect reports at checkout">حضور الطاقم والسائقين وبلاغات أعطالهم عند الانصراف</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/d1b79d1e.webp" alt="ملف الموظف الشامل" data-ar-alt="ملف الموظف الشامل" data-en-alt="Employee 360 dossier" loading="lazy" /><span class="cap"><b data-en="Employee 360 dossier">ملف الموظف الشامل</b><span data-en="An employee&#x27;s data and activity in one file">بيانات الموظف ونشاطه في ملف واحد</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/55caaad1.webp" alt="مركز ملاحظات الطاقم" data-ar-alt="مركز ملاحظات الطاقم" data-en-alt="Staff notes communication hub" loading="lazy" /><span class="cap"><b data-en="Staff notes communication hub">مركز ملاحظات الطاقم</b><span data-en="Notes between staff and management in one place">ملاحظات بين الطاقم والإدارة في مكان واحد</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="reports">
+      <h3 data-en="Reports">التقارير</h3>
+      <p data-en="Production, client, material and fleet indicators, plus shift handovers.">مؤشرات الإنتاج والعملاء والخامات والأسطول وتسليم الورديات.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/82d5f6d9.webp" alt="مؤشرات الإنتاج اليومي" data-ar-alt="مؤشرات الإنتاج اليومي" data-en-alt="Daily production KPIs" loading="lazy" /><span class="cap"><b data-en="Daily production KPIs">مؤشرات الإنتاج اليومي</b><span data-en="Today&#x27;s production and plant operating indicators">إنتاج اليوم ومؤشرات تشغيل المحطة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/b840721a.webp" alt="حصة العملاء من الإنتاج" data-ar-alt="حصة العملاء من الإنتاج" data-en-alt="Clients&#x27; share of production" loading="lazy" /><span class="cap"><b data-en="Clients&#x27; share of production">حصة العملاء من الإنتاج</b><span data-en="Each client&#x27;s share of plant production — client names blurred in this view">حصة كل عميل من إنتاج المحطة — أسماء العملاء مطموسة في العرض</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/6f566741.webp" alt="الإنتاج والاستهلاك لكل خلطة" data-ar-alt="الإنتاج والاستهلاك لكل خلطة" data-en-alt="Production &amp; consumption per mix" loading="lazy" /><span class="cap"><b data-en="Production &amp; consumption per mix">الإنتاج والاستهلاك لكل خلطة</b><span data-en="Production and cement/aggregate consumption per mix">إنتاج واستهلاك أسمنت وركام لكل خلطة</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/65565a85.webp" alt="كفاءة الأسطول" data-ar-alt="كفاءة الأسطول" data-en-alt="Fleet efficiency" loading="lazy" /><span class="cap"><b data-en="Fleet efficiency">كفاءة الأسطول</b><span data-en="Mixer and equipment performance across trips">أداء الخلاطات والمعدات عبر الرحلات</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img src="img/15ce333d.webp" alt="تسليم واستلام الورديات" data-ar-alt="تسليم واستلام الورديات" data-en-alt="Shift handovers" loading="lazy" /><span class="cap"><b data-en="Shift handovers">تسليم واستلام الورديات</b><span data-en="Shift handover with its notes between crews">تسليم الوردية بملاحظاتها بين الطاقم</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="admin">
+      <h3 data-en="Company administration">إدارة الشركة</h3>
+      <p data-en="Managing the company&#x27;s users and plants from within the company account — demo example.">إدارة مستخدمي الشركة ومحطاتها من داخل حساب الشركة — مثال تجريبي.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img src="img/266555cc.webp" alt="إدارة المستخدمين والمحطات" data-ar-alt="إدارة المستخدمين والمحطات" data-en-alt="Users &amp; plants administration" loading="lazy" /><span class="cap"><b data-en="Users &amp; plants administration">إدارة المستخدمين والمحطات</b><span data-en="Your company&#x27;s plant and user limits — a demo example, not a customer subscription">حدود المحطات والمستخدمين لشركتك — مثال تجريبي، ليس اشتراك عميل</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    <div class="gal-group" data-group="driver">
+      <h3 data-en="Driver on mobile &amp; login">السائق من الموبايل وتسجيل الدخول</h3>
+      <p data-en="The driver follows his load from his phone in Arabic, plus a simple login for every user.">السائق يتابع نقلته من موبايله بالعربي، وشاشة تسجيل دخول بسيطة لكل مستخدم.</p>
+      <div class="gal-grid">
+      <button class="gal-item" type="button"><img class="contain" src="img/e0b56fc0.webp" alt="السائق يتابع نقلته من موبايله" data-ar-alt="السائق يتابع نقلته من موبايله" data-en-alt="Driver follows his load from his phone" loading="lazy" /><span class="cap"><b data-en="Driver follows his load from his phone">السائق يتابع نقلته من موبايله</b><span data-en="Current load and stage from the phone — client name blurred in this view">النقلة الحالية ومرحلتها من الموبايل — اسم العميل مطموس في العرض</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      <button class="gal-item" type="button"><img class="contain" src="img/9ee179dd.webp" alt="تسجيل الدخول بالعربي" data-ar-alt="تسجيل الدخول بالعربي" data-en-alt="Arabic login" loading="lazy" /><span class="cap"><b data-en="Arabic login">تسجيل الدخول بالعربي</b><span data-en="Every user signs in with his own account and role">دخول كل مستخدم بحسابه ودوره</span><span class="cap-note" data-en="Demo data — test company, interface illustration only.">بيانات تجريبية — شركة اختبار، لتوضيح الواجهة فقط.</span></span></button>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+</div>
+<div id="panel-roles">
+<section id="roles">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="Who sees what — and who approves what">مين بيشوف إيه — ومين بيعتمد إيه</h2>
+      <p data-en="Every role sees its own part of the plant, and in the verification flows approval comes from a different person than the one who entered the record.">كل دور بيشوف الجزء بتاعه من المحطة، وفي مسارات التحقق الاعتماد بييجي من شخص مختلف عن اللي دخّل السجل.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr>
+          <th data-en="Role">الدور</th>
+          <th data-en="Sees">بيشوف</th>
+          <th data-en="Enters / does">بيدخّل / بيعمل</th>
+          <th data-en="Approves">بيعتمد</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td class="role" data-en="Company owner">مالك الشركة</td>
+            <td data-label="بيشوف" data-en="All his plants, reports and alerts">كل محطاته والتقارير والتنبيهات</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Manages plants and users">بيدير المحطات والمستخدمين</td>
+            <td data-label="بيعتمد"><span class="yes" data-en="Yes — final approval">أيوه — اعتماد نهائي</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Plant manager">مدير المحطة</td>
+            <td data-label="بيشوف" data-en="His whole plant: bons, stock, fuel, staff">محطته كلها: بونات ومخزون ووقود وموظفين</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Runs the plant's day and its users">بيدير يوم المحطة ومستخدميها</td>
+            <td data-label="بيعتمد"><span class="yes" data-en="Yes — plant approvals">أيوه — اعتمادات المحطة</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Operator">المشغّل</td>
+            <td data-label="بيشوف" data-en="Pour bons and mix quantities at the plant">بونات الصب وكميات الخلطات بالمحطة</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Issues pour bons">بيصدر بونات الصب</td>
+            <td data-label="بيعتمد"><span class="yes" data-en="Verifies cement supply">بيتحقق من توريد الأسمنت</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Supervisor">المشرف</td>
+            <td data-label="بيشوف" data-en="Trips and bons needing verification">الرحلات والبونات المحتاجة تحقق</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Follows trip steps">بيتابع خطوات الرحلة</td>
+            <td data-label="بيعتمد"><span class="yes" data-en="Verifies trips as second person">بيتحقق من الرحلات كشخص تاني</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Driver">السائق</td>
+            <td data-label="بيشوف" data-en="His own trips and fills">رحلاته وتفويلاته هو بس</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Confirms trip steps; writes defect notes">بيأكد خطوات الرحلة؛ وبيكتب ملاحظات الأعطال</td>
+            <td data-label="بيعتمد"><span class="yes" data-en="Confirms his trip and fuel fill">بيأكد رحلته وتفويلة الجاز بتاعته</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Storekeeper">أمين المخزن</td>
+            <td data-label="بيشوف" data-en="Supply bons and material balances">بونات التوريد وأرصدة الخامات</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Enters every supply bon and fuel delivery">بيدخّل كل بون توريد وتوريدة جاز</td>
+            <td data-label="بيعتمد"><span class="no" data-en="Never — someone else verifies his entries">أبداً — غيره بيتحقق من إدخالاته</span></td>
+          </tr>
+          <tr>
+            <td class="role" data-en="Lab technician">فني المعمل</td>
+            <td data-label="بيشوف" data-en="Mixes and material deliveries">الخلطات وتوريدات الخامات</td>
+            <td data-label="بيدخّل / بيعمل" data-en="Follows mix quality quantities">بيتابع كميات جودة الخلطات</td>
+            <td data-label="بيعتمد"><span class="yes" data-en="Verifies non-cement materials">بيتحقق من الخامات غير الأسمنت</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</div>
+<div id="panel-reports">
+<section id="reports">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="Reports that answer before you ask">تقارير بتجاوب قبل ما تسأل</h2>
+      <p data-en="Daily production, client shares, material true waste and fleet efficiency — computed from the bons themselves, not typed in by hand at the end of the month.">إنتاج اليوم، حصص العملاء، الهوالك الحقيقية للخامات، وكفاءة الأسطول — محسوبة من البونات نفسها، مش متكتبة يدوياً آخر الشهر.</p>
+    </div>
+    <div class="rep-grid">
+      <div class="feat"><h3 data-en="Daily production KPIs">مؤشرات إنتاج اليوم</h3><p data-en="Volume, bons and cement rate for the day and the month, per plant.">الحجم والبونات ومعدل الأسمنت لليوم والشهر، لكل محطة.</p></div>
+      <div class="feat"><h3 data-en="Clients' share of production">حصة العملاء من الإنتاج</h3><p data-en="Each client's share of plant production and withdrawals in the period.">حصة كل عميل من إنتاج المحطة ومسحوباته في الفترة.</p></div>
+      <div class="feat"><h3 data-en="Material true waste">الهوالك الحقيقية للخامات</h3><p data-en="Opening stock + supplied − consumed − closing count: the real loss, separated from stock movement.">جرد افتتاحي + مورَّد − مستهلَك − جرد ختامي: الفقد الحقيقي منفصل عن حركة المخزون.</p></div>
+      <div class="feat"><h3 data-en="Fleet efficiency">كفاءة الأسطول</h3><p data-en="Which mixers worked, how much they carried, and where time went.">أنهي خلاطات اشتغلت، حملت قد إيه، والوقت راح فين.</p></div>
+      <div class="feat"><h3 data-en="Shift handovers">تسليم الورديات</h3><p data-en="Each shift closes with its numbers recorded, so the next shift starts from facts.">كل وردية بتتقفل بأرقامها متسجلة، فالوردية اللي بعدها تبدأ من حقائق.</p></div>
+    </div>
+    <div class="gal-grid" id="repShots" style="margin-top:28px"></div>
+    <p class="demo-note" data-en="Screens show demo data from a test company, to illustrate the interface only.">الشاشات ببيانات تجريبية من شركة اختبار، لتوضيح الواجهة فقط.</p>
+  </div>
+</section>
+</div>
+<div id="panel-faq">
+<section id="deployment" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="How ConTrack runs: cloud-first, local option">طريقة التشغيل: سحابي أولاً، وخيار محلي</h2>
+      <p data-en="The default is cloud operation so the owner and managers can follow the plant from anywhere. If your company prefers to keep its data inside its own premises, a local deployment option is available — we discuss which fits your plant in the demo.">الافتراضي هو التشغيل السحابي عشان المالك والمديرين يتابعوا المحطة من أي مكان. ولو شركتك تفضّل بياناتها جوه مقراتها، فيه خيار تشغيل محلي — وبنناقش الأنسب لمحطتك في العرض التجريبي.</p>
+    </div>
+    <div class="deploy-grid">
+      <div class="deploy">
+        <span class="tag" data-en="Default">الافتراضي</span>
+        <h3 data-en="Cloud-first">سحابي أولاً</h3>
+        <p data-en="Plants, bons, stock, fuel and reports reachable from the office, home or the road — one account per user, each with his role.">المحطات والبونات والمخزون والوقود والتقارير متاحة من المكتب أو البيت أو الطريق — حساب لكل مستخدم بدوره.</p>
+      </div>
+      <div class="deploy">
+        <span class="tag" data-en="Option">خيار متاح</span>
+        <h3 data-en="Local inside your company">محلي داخل شركتك</h3>
+        <p data-en="For companies that do not want operational data leaving their premises, ConTrack can be deployed locally on the company's own server.">للشركات اللي مش عايزة بيانات التشغيل تطلع بره مقراتها، ConTrack ممكن يتشغّل محلياً على سيرفر الشركة نفسه.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-en="Frequently asked questions">أسئلة شائعة</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary data-en="Does ConTrack run in the cloud or locally?">ConTrack بيشتغل سحابي ولا محلي؟</summary>
+        <p class="ans" data-en="Cloud-first by default, so the owner and managers can follow the plant from anywhere. A local deployment option inside your company is also available if you prefer operational data to stay on your own server — we discuss which fits your plant in the demo.">سحابي أولاً بشكل افتراضي، عشان المالك والمديرين يتابعوا المحطة من أي مكان. وفيه كمان خيار تشغيل محلي داخل شركتك لو تفضّل بيانات التشغيل على سيرفرك — وبنناقش الأنسب لمحطتك في العرض التجريبي.</p>
+      </details>
+      <details>
+        <summary data-en="Are the numbers in the screenshots real results?">الأرقام اللي في الشاشات دي نتائج حقيقية؟</summary>
+        <p class="ans" data-en="No. The screens come from a test company we build and check the system on. The numbers and names in them are demo data shown to illustrate the interface only — not a real customer's volumes or fuel figures.">لأ. الشاشات من شركة اختبار بنبني وبنراجع عليها النظام. الأرقام والأسماء الظاهرة فيها بيانات تجريبية لتوضيح الواجهة فقط — مش كميات أو أرقام وقود لعميل حقيقي.</p>
+      </details>
+      <details>
+        <summary data-en="How does fuel control work?">رقابة الوقود بتشتغل إزاي؟</summary>
+        <p class="ans" data-en="A diesel delivery is weighed twice — full on arrival and empty after unloading, the same way cement is handled — and its density is checked. A second person verifies the delivery before it enters the tank balance, and dispensing is tied to pump-meter readings and the vehicle filled.">توريدة الجاز بتتوزن مرتين — مليانة عند الوصول وفاضية بعد التفريغ، بنفس طريقة الأسمنت — وبتتفحص كثافتها. وشخص تاني بيتحقق من التوريدة قبل ما تدخل رصيد التانك، والصرف مربوط بقراءات عداد الطرمبة وبالمعدة اللي اتفوّلت.</p>
+      </details>
+      <details>
+        <summary data-en="Can one company run several plants?">هل شركة واحدة تقدر تشغّل محطات متعددة؟</summary>
+        <p class="ans" data-en="Yes. ConTrack is multi-plant: the company owner sees all his plants, each plant manager runs his own plant, and each plant's data stays separate.">أيوه. ConTrack متعدد المحطات: مالك الشركة بيشوف كل محطاته، وكل مدير محطة بيدير محطته، وبيانات كل محطة منفصلة عن التانية.</p>
+      </details>
+      <details>
+        <summary data-en="Is the interface in Arabic?">الواجهة بالعربي؟</summary>
+        <p class="ans" data-en="Yes — Arabic-first, right-to-left, built for how Egyptian plants actually name things: bons, mixes, silos and gates.">أيوه — عربي أولاً، من اليمين لليسار، ومبنية على مسميات المحطات المصرية الفعلية: البونات والخلطات والصوامع والبوابات.</p>
+      </details>
+      <details>
+        <summary data-en="How do I see it working?">إزاي أشوفه شغال؟</summary>
+        <p class="ans"><span data-en="Message us on WhatsApp at">كلّمنا على واتساب على</span> <a href="https://wa.me/201011541109?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20ConTrack%20%D9%84%D9%85%D8%AD%D8%B7%D8%AA%D9%8A" target="_blank" rel="noopener" dir="ltr" style="font-weight:900;text-decoration:underline">01011541109</a> <span data-en="and we will arrange a demo walkthrough of the screens on this page.">وهنرتّب عرض تجريبي للشاشات اللي في الصفحة دي.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+</div>
+<section id="trust"><div class="wrap"><h2 data-en="Who is behind ConTrack?">مين ورا ConTrack؟</h2><p data-en="Eng. Ahmed Yasser, civil engineer and developer. ConTrack comes from problems I saw at a concrete plant.">م. أحمد ياسر، مهندس مدني ومطوّر. بنيت ConTrack من مشاكل شفتها بنفسي في محطة خرسانة.</p><div class="boxes"><div class="box"><h3 data-en="Start with one plant">ابدأ بمحطة واحدة</h3><p data-en="A pilot alongside paper before you rely on it.">تشغيل تجريبي بالتوازي مع الورق قبل ما تعتمد عليه.</p></div><div class="box"><h3 data-en="What does it cost?">بكام؟</h3><p data-en="An annual subscription by number of plants and users, priced after the demo.">اشتراك سنوي حسب عدد المحطات والمستخدمين. السعر بنحدده بعد العرض التجريبي.</p></div><div class="box"><h3 data-en="Who owns the data?">البيانات ملك مين؟</h3><p data-en="Your plant data is yours, and you can request a copy.">بيانات محطتك ملكك، وتقدر تطلب نسخة منها.</p></div></div></div></section>
+<div id="panel-contact">
+<section class="final" id="contact-sec">
+  <div class="wrap">
+    <h2 data-en="See your plant before it counts against you">شوف محطتك قبل ما تتحسب عليك</h2>
+    <p data-en="Book a demo and we will walk through the bons, the silos, the fuel and the reports together — and hear what your plant needs from it.">احجز عرض تجريبي وهنعدّي مع بعض على البونات والصوامع والوقود والتقارير — ونسمع محطتك محتاجة منه إيه.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/201011541109?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20ConTrack%20%D9%84%D9%85%D8%AD%D8%B7%D8%AA%D9%8A" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+        <span data-en="Book a demo on WhatsApp">احجز عرض تجريبي على واتساب</span>
+        <span class="num">01011541109</span>
+      </a>
+    </div>
+    <div class="contact-row">
+      <a href="tel:+201011541109">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2Z"/></svg>
+        <span data-en="Phone / WhatsApp:">تليفون / واتساب:</span> <span dir="ltr">01011541109</span>
+      </a>
+      <a href="mailto:ahmedy1902@gmail.com">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <span data-en="Email:">الإيميل:</span> <span dir="ltr">ahmedy1902@gmail.com</span>
+      </a>
+      <a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1ZM7.1 20.4H3.6V9h3.5v11.4Z"/></svg>
+        <span data-en="LinkedIn:">لينكد إن:</span> <span dir="ltr">linkedin.com/in/ahmed-y-ezzat</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0"><div class="wrap"><div class="sec-head"><h2 data-en="What happens in the demo">إيه اللي بيحصل في العرض التجريبي</h2><p data-en="We walk the screens together on your plant workflow: pour bons, silos and material balances, fuel control, then reports — and hear what your plant needs. Bring your plant count and how bons move on paper today.">هنعدّي على الشاشات مع بعض على سير عمل محطتك: بونات الصب، الصوامع وأرصدة الخامات، رقابة الوقود، وبعدين التقارير — ونسمع محطتك محتاجة إيه. جهّز عدد محطاتك والبون بيتحرك إزاي على الورق النهاردة.</p></div></div></section>
+</div>
 </main>
-<div class="hazard"></div>
-<footer><div class="wrap foot-in">
-<img class="foot-logo" src="assets/logo.webp" alt="ConTrack">
-<span>ConTrack — <span data-ar="اللي بيضيع من عندك… بيدخل جيب غيرك" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك</span></span>
-<span class="foot-links">
-<a data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener">WhatsApp <span dir="ltr">01011541109</span></a>
-<a href="mailto:ahmedy1902@gmail.com">ahmedy1902@gmail.com</a>
-<a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener">LinkedIn</a>
-</span>
-</div></footer>
-<a class="wa-float" data-wa href="https://wa.me/201011541109" target="_blank" rel="noopener" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
-<dialog class="lightbox" id="lightbox" aria-label="Screenshot"><div class="lb-box"><img id="lbImg" alt=""><div class="lb-cap"><p id="lbCap"></p><button class="lb-close" id="lbClose" type="button" data-ar="إغلاق" data-en="Close">إغلاق</button></div></div></dialog>
+<footer>
+  <div class="wrap foot-in"><img class="foot-logo" src="img/2df6f976.webp" alt="ConTrack" width="72" height="72" />
+    <span><b>ConTrack</b> — <span class="foot-slogan" data-en="Your loss, their gain — stop the drain.">اللي بيضيع من عندك… بيدخل جيب غيرك.</span> <span data-en="Ready-mix concrete plant management, Arabic-first.">إدارة محطات الخرسانة الجاهزة، عربي أولاً.</span></span>
+    <span data-en="Cloud-first, with a local option. Screens show demo data from a test company.">تشغيل سحابي أولاً مع خيار محلي. الشاشات ببيانات تجريبية من شركة اختبار.</span>
+    <span class="foot-links"><a href="https://wa.me/201011541109?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20ConTrack%20%D9%84%D9%85%D8%AD%D8%B7%D8%AA%D9%8A" target="_blank" rel="noopener" dir="ltr">01011541109</a><a href="tel:+201011541109" data-en="Call">اتصال</a><a href="mailto:ahmedy1902@gmail.com" dir="ltr">ahmedy1902@gmail.com</a><a href="https://www.linkedin.com/in/ahmed-y-ezzat/" target="_blank" rel="noopener" dir="ltr">LinkedIn</a><a href="https://ahmedy1902.github.io/Con-Track/" dir="ltr">ahmedy1902.github.io/Con-Track</a></span>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201011541109?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20ConTrack%20%D9%84%D9%85%D8%AD%D8%B7%D8%AA%D9%8A" target="_blank" rel="noopener" data-en="Book a demo">احجز عرض تجريبي</a>
+<dialog class="lightbox" id="lightbox" aria-label="شاشة مكبرة / Screenshot enlarged">
+  <div class="lb-box">
+    <img id="lbImg" alt="" />
+    <div class="lb-cap">
+      <p id="lbCap"></p>
+      <button class="lb-close" id="lbClose" type="button" data-en="Close">إغلاق</button>
+    </div>
+  </div>
+</dialog>
 <script>
-const shots=[
-['hero-dashboard.webp','كل محطاتك في شاشة واحدة','All your plants on one screen','لوحة مالك الشركة','Owner dashboard'],
-['trips.webp','كل بون ماشي قدام عينك','Every ticket moving in front of you','لوحة النقلات الحية','Live trips board'],
-['verification.webp','الاختلاف بيقف قبل ما يعدي','Mismatches stop before they pass','مركز التحقق الثنائي','Dual verification center'],
-['supply.webp','الصومعة بتتكلم قبل ما تفضى','The silo speaks before it empties','توريد الخامات وأرصدة الصوامع','Supply and silo balances'],
-['fuel.webp','الجاز بمطابقة وزن وكثافة','Diesel matched by weight and density','رقابة الوقود','Fuel control'],
-['reports.webp','فرق اليوم في نفس اليوم','Today\u2019s variance, today','تقارير الإنتاج اليومية','Daily production reports'],
-['staff.webp','مين حضر ومين اشتغل','Who attended, who worked','الحضور والطاقم','Attendance and staff'],
-['driver.webp','السائق شايف بونه بس','The driver sees only his ticket','مقصورة السائق على الموبايل','Driver mobile cockpit']];
-let lang='ar';
-const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
-function renderShots(){document.getElementById('shots').innerHTML=shots.map((s,i)=>`<button type="button" class="gal-item" data-i="${i}"><img class="${(s[0]=='driver.webp'||s[0]=='staff.webp')?'contain':''}" width="1440" height="810" src="assets/${s[0]}" alt="${lang=='ar'?s[3]:s[4]}" loading="lazy"><span class="cap"><b>${lang=='ar'?s[1]:s[2]}</b><span>${lang=='ar'?s[3]:s[4]}</span></span></button>`).join('');
-document.querySelectorAll('.gal-item').forEach(el=>el.onclick=()=>{const s=shots[+el.dataset.i];lbImg.src='assets/'+s[0];lbImg.alt=lang=='ar'?s[3]:s[4];lbCap.textContent=(lang=='ar'?s[1]:s[2])+' — '+(lang=='ar'?s[3]:s[4]);lb.showModal()})}
-renderShots();
-document.getElementById('lbClose').onclick=()=>lb.close();
-lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
-const root=document.documentElement;
-try{if(localStorage.contrackTheme)root.dataset.theme=localStorage.contrackTheme}catch(e){}
-const themeBtn=document.getElementById('themeBtn');
-function paintTheme(){themeBtn.textContent=root.dataset.theme=='dark'?(lang=='ar'?'☀️ فاتح':'☀️ Light'):(lang=='ar'?'🌙 غامق':'🌙 Dark')}
-paintTheme();
-themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme=='dark'?'light':'dark';try{localStorage.contrackTheme=root.dataset.theme}catch(e){}paintTheme()};
-document.getElementById('langBtn').onclick=e=>{lang=lang=='ar'?'en':'ar';root.lang=lang;root.dir=lang=='ar'?'rtl':'ltr';e.target.textContent=lang=='ar'?'English':'عربي';document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);renderShots();paintTheme()};
-// Sticky anchor tabs: highlight section in view (same page, no tab panels).
-const tabLinks=[...document.querySelectorAll('.tabbar a')];
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabLinks.forEach(a=>{const on=a.hash=='#'+e.target.id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}})},{rootMargin:'-35% 0px -55% 0px'});
-['problem','solution','screens','trust','faq','contact'].forEach(id=>io.observe(document.getElementById(id)));
-addEventListener('scroll',()=>{if(scrollY<300)tabLinks.forEach(a=>{a.classList.remove('active');a.removeAttribute('aria-current')});if(innerHeight+scrollY>=document.body.scrollHeight-4){tabLinks.forEach(a=>{const on=a.hash=='#contact';a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}},{passive:true});
-// WhatsApp click counting: local counter + analytics event if Ahmed enables GA/Plausible above.
-document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',()=>{
- let n=1;try{n=+(localStorage.contrackWaClicks||0)+1;localStorage.contrackWaClicks=n}catch(e){}
- if(window.gtag)gtag('event','whatsapp_click',{count:n});
- if(window.plausible)plausible('WhatsApp Click');
-}));
-if(window.CONTRACK_GA_ID){const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+window.CONTRACK_GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',window.CONTRACK_GA_ID)}
-if(window.CONTRACK_PLAUSIBLE_DOMAIN){const s=document.createElement('script');s.defer=true;s.dataset.domain=window.CONTRACK_PLAUSIBLE_DOMAIN;s.src='https://plausible.io/js/script.js';document.head.appendChild(s)}
+(function(){
+  var lang='ar';
+  var nodes=document.querySelectorAll('[data-en]');
+  nodes.forEach(function(el){ el.dataset.ar=el.textContent; });
+  var imgs=document.querySelectorAll('img[data-en-alt]');
+  imgs.forEach(function(im){ im.dataset.arAlt=im.dataset.arAlt||im.alt; im.loading='lazy'; im.decoding='async'; });
+  var heroImg=document.querySelector('.hero .shot-frame img'); if(heroImg){heroImg.loading='eager';heroImg.fetchPriority='high';}
+  var labels=document.querySelectorAll('td[data-label]');
+  var labelEn={'بيشوف':'Sees','بيدخّل / بيعمل':'Enters / does','بيعتمد':'Approves','الورق والتليفون':'Paper & phone','ConTrack':'ConTrack'};
+  labels.forEach(function(td){ td.dataset.arLabel=td.dataset.label; });
+  var toggle=document.getElementById('langToggle');
+  function setLang(next){
+    lang=next;
+    document.documentElement.lang=lang;
+    document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+    nodes.forEach(function(el){ el.textContent=(lang==='ar')?el.dataset.ar:el.dataset.en; });
+    imgs.forEach(function(im){ im.alt=(lang==='ar')?im.dataset.arAlt:im.dataset.enAlt; });
+    labels.forEach(function(td){ td.dataset.label=(lang==='ar')?td.dataset.arLabel:(labelEn[td.dataset.arLabel]||td.dataset.arLabel); });
+    toggle.textContent=(lang==='ar')?'English':'العربية';
+    document.title=(lang==='ar')?'ConTrack — إدارة محطات الخرسانة الجاهزة':'ConTrack — Ready-Mix Concrete Plant Management';
+  }
+  toggle.addEventListener('click',function(){ setLang(lang==='ar'?'en':'ar'); if(window.__syncTheme)window.__syncTheme(); });
+
+  /* theme toggle */
+  var themeBtn=document.getElementById('themeToggle');
+  function syncTheme(){
+    var dark=document.documentElement.dataset.theme==='dark';
+    themeBtn.setAttribute('aria-pressed',dark?'true':'false');
+    document.getElementById('themeIcon').textContent=dark?'☀️':'🌙';
+    var lbl=themeBtn.querySelector('[data-en]');
+    lbl.textContent=dark?(lang==='ar'?'فاتح':'Light'):(lang==='ar'?'غامق':'Dark');
+    lbl.dataset.ar=dark?'فاتح':'غامق'; lbl.dataset.en=dark?'Light':'Dark';
+  }
+  themeBtn.addEventListener('click',function(){
+    var next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+    document.documentElement.dataset.theme=next;
+    try{localStorage.setItem('contrack-theme',next);}catch(e){}
+    syncTheme();
+  });
+  syncTheme(); window.__syncTheme=syncTheme;
+  /* tabs */
+  var tabs=[].slice.call(document.querySelectorAll('[data-tabbtn]'));
+  var ids=tabs.map(function(t){return t.dataset.tab;});
+  function activate(id,focus,push){
+    if(ids.indexOf(id)<0) id='home';
+    tabs.forEach(function(t){
+      var on=t.dataset.tab===id;
+      t.setAttribute('aria-current',on?'true':'false');
+      
+      if(on&&focus) t.focus();
+      if(on) t.scrollIntoView({block:'nearest',inline:'nearest'});
+    });
+    if(push!==false && location.hash!=='#'+id) history.pushState(null,'','#'+id);
+    if(push!==false||location.hash) document.getElementById('panel-'+id).scrollIntoView();
+    var lbl=document.querySelector('#tab-'+id+' span');
+    if(lbl) document.title='ConTrack — '+lbl.textContent;
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){activate(t.dataset.tab,false);});
+    t.addEventListener('keydown',function(e){
+      var rtl=document.documentElement.dir==='rtl',n=null;
+      if(e.key==='ArrowRight') n=rtl?i-1:i+1;
+      else if(e.key==='ArrowLeft') n=rtl?i+1:i-1;
+      else if(e.key==='Home') n=0;
+      else if(e.key==='End') n=tabs.length-1;
+      if(n!==null){e.preventDefault();activate(tabs[(n+tabs.length)%tabs.length].dataset.tab,true);}
+    });
+  });
+  document.querySelectorAll('[data-goto]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();activate(a.dataset.goto,false);});
+  });
+  window.addEventListener('hashchange',function(){var h=location.hash.slice(1); if(ids.indexOf(h)>=0) activate(h,false,false);});
+  activate(location.hash.slice(1)||'home',false,false);
+
+  /* gallery filters */
+  var galSec=document.querySelector('#panel-gallery .gal-grid');
+  if(galSec){
+    var filters=[['all','الكل','All'],['dashboard','لوحة المتابعة','Dashboard'],['trips','البونات والرحلات','Bons & trips'],['verify','التحقق الثنائي','Verification'],['supply','الخامات والصوامع','Materials'],['fuel','الوقود','Fuel'],['fleet','الأسطول','Fleet'],['recipes','الخلطات','Recipes'],['staff','الموظفون','Staff'],['reports','التقارير','Reports'],['admin','إدارة الشركة','Company admin'],['driver','السائق','Driver']];
+    var bar=document.createElement('div');bar.className='gal-filters';bar.setAttribute('role','group');bar.setAttribute('aria-label','فلترة الشاشات / Gallery filter');
+    filters.forEach(function(f){
+      var b=document.createElement('button');b.type='button';b.dataset.filter=f[0];
+      b.setAttribute('aria-pressed',f[0]==='all'?'true':'false');
+      var s=document.createElement('span');s.textContent=f[1];s.dataset.en=f[2];s.dataset.ar=f[1];b.appendChild(s);
+      nodes=document.querySelectorAll('[data-en]');
+      b.addEventListener('click',function(){
+        bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});
+        b.setAttribute('aria-pressed','true');
+        document.querySelectorAll('.gal-group').forEach(function(g){
+          g.hidden=!(f[0]==='all'||g.dataset.group===f[0]);
+        });
+      });
+      bar.appendChild(b);
+    });
+    var firstGroup=document.querySelector('.gal-group'); firstGroup.parentNode.insertBefore(bar,firstGroup);
+    /* re-register lang nodes incl. filter chips */
+    nodes=document.querySelectorAll('[data-en]');
+    nodes.forEach(function(el){ if(!el.dataset.ar) el.dataset.ar=el.textContent; });
+  }
+
+  /* reports tab: clone report screenshots (no extra bytes) */
+  var rep=document.getElementById('repShots');
+  var repGroup=document.querySelector('.gal-group[data-group=reports]');
+  if(rep&&repGroup){
+    repGroup.querySelectorAll('.gal-item').forEach(function(item){
+      var c=item.cloneNode(true);var ci=c.querySelector('img');if(ci){ci.loading='eager';}rep.appendChild(c);
+    });
+  }
+
+  nodes=document.querySelectorAll('[data-en]');
+  nodes.forEach(function(el){ if(!el.dataset.ar) el.dataset.ar=el.textContent; });
+  imgs=document.querySelectorAll('img[data-en-alt]');
+  imgs.forEach(function(im){ im.dataset.arAlt=im.dataset.arAlt||im.alt; });
+  if(lang==='en') setLang('en');
+  var dlg=document.getElementById('lightbox');
+  var lbImg=document.getElementById('lbImg');
+  var lbCap=document.getElementById('lbCap');
+  var heroFrame=document.querySelector('.hero .shot-frame');
+  if(heroFrame){heroFrame.setAttribute('tabindex','0');heroFrame.setAttribute('role','button');
+    heroFrame.setAttribute('aria-label','تكبير شاشة التقارير / Enlarge reports screenshot');
+    function openHero(){var im=heroFrame.querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;
+      lbCap.textContent=(document.documentElement.lang==='en'?'Demo data — ConTrack reports from a test company.':'بيانات تجريبية — تقارير ConTrack من شركة اختبار.');
+      if(dlg.showModal){dlg.showModal();}}
+    heroFrame.addEventListener('click',openHero);
+    heroFrame.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openHero();}});}
+  document.querySelectorAll('.gal-item').forEach(function(item){
+    item.setAttribute('tabindex','0');item.setAttribute('role','button');
+    function open(){
+      var img=item.querySelector('img');
+      var cap=item.querySelector('.cap b');
+      lbImg.src=img.src; lbImg.alt=img.alt;
+      lbCap.textContent=cap?cap.textContent:'';
+      if(dlg.showModal){ dlg.showModal(); }
+    }
+    item.addEventListener('click',open);
+    item.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  });
+  document.getElementById('lbClose').addEventListener('click',function(){ dlg.close(); });
+  dlg.addEventListener('click',function(e){ if(e.target===dlg){ dlg.close(); } });
+})();
 </script>
-</body></html>
+<script>
+addEventListener('scroll',function(){
+  document.documentElement.classList.toggle('scrolled',scrollY>500);
+  var cur='home';
+  document.querySelectorAll('[id^=panel-]').forEach(function(p){if(p.getBoundingClientRect().top<200)cur=p.id.slice(6);});
+  document.querySelectorAll('[data-tabbtn]').forEach(function(t){t.setAttribute('aria-current',String(t.dataset.tab===cur));});
+},{passive:true});
+</script>
+</body>
+</html>
